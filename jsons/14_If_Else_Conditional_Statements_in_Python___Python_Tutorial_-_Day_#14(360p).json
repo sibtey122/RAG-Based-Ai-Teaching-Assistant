@@ -1,0 +1,3638 @@
+{
+    "chunks": [
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 0.0,
+            "end": 5.6000000000000005,
+            "text": " Do you remember when it used to rain in our childhood, we used to say that if it rains then we will not go to school."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 5.6000000000000005,
+            "end": 7.8,
+            "text": " And if it does not rain then we will go to school."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 7.8,
+            "end": 9.4,
+            "text": " In this way, we used to make a decision."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 9.4,
+            "end": 11.6,
+            "text": " We make a lot of decisions in our life."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 11.6,
+            "end": 15.200000000000001,
+            "text": " For example, if I am tired then I will not go out to roam."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 15.200000000000001,
+            "end": 18.3,
+            "text": " And if I am not tired then I will go out to roam."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 18.3,
+            "end": 21.400000000000002,
+            "text": " So this kind of decision making goes on that if you are hungry then order food."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 21.400000000000002,
+            "end": 22.3,
+            "text": " If you are not hungry then don't order."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 22.3,
+            "end": 25.3,
+            "text": " If you are hungry and have money in your pocket then order food."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 25.3,
+            "end": 27.0,
+            "text": " Otherwise, control your hunger."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 27.0,
+            "end": 28.400000000000002,
+            "text": " Make something at home and eat."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 28.4,
+            "end": 31.2,
+            "text": " So this kind of decision making goes on in our daily life."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 31.2,
+            "end": 34.199999999999996,
+            "text": " In our Python programming also to do this kind of decision making,"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 34.199999999999996,
+            "end": 35.4,
+            "text": " there are if else statements."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 35.4,
+            "end": 40.2,
+            "text": " We can use if, we can use elif, we can use else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 40.2,
+            "end": 45.2,
+            "text": " How to use all these conditionals in Python programming, I will tell you today."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 45.2,
+            "end": 48.0,
+            "text": " Let's go to the computer screen and let's get started."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 48.0,
+            "end": 58.6,
+            "text": " So guys, I will open my rappel."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 58.6,
+            "end": 60.0,
+            "text": " First of all, it is of day 14."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 60.0,
+            "end": 63.0,
+            "text": " And as you can see here, today's topic is if else statement."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " Many times in the program, it happens that according to a condition,"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 66.0,
+            "end": 67.4,
+            "text": " I will do some work."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 67.4,
+            "end": 70.8,
+            "text": " For example, let's say I take an input from the user."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 70.8,
+            "end": 74.8,
+            "text": " And I say, by the way, I can write int input like this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 74.8,
+            "end": 78.8,
+            "text": " To take an input as an integer."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 78.8,
+            "end": 81.8,
+            "text": " Because you know that whatever comes from the input, it comes as a string."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 81.8,
+            "end": 85.39999999999999,
+            "text": " And if I want to take it in an integer, then I can use the int function."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 85.39999999999999,
+            "end": 86.8,
+            "text": " I can do typecasting of these."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 86.8,
+            "end": 88.8,
+            "text": " Suppose I say enter your age."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 88.8,
+            "end": 92.8,
+            "text": " And I am bringing the user's age in A."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 92.8,
+            "end": 95.8,
+            "text": " And I do something like this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 95.8,
+            "end": 103.8,
+            "text": " Your age is and I will put a comma in some way and print its age."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 103.8,
+            "end": 109.8,
+            "text": " After this, I can display it conditionally if its age is more than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 109.8,
+            "end": 111.8,
+            "text": " That you can drive or you can not drive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 111.8,
+            "end": 113.8,
+            "text": " One of the two things is fine."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 113.8,
+            "end": 118.8,
+            "text": " Assume that its age is greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 118.8,
+            "end": 122.8,
+            "text": " So I will tell him that what you do, I will put a colon like this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 122.8,
+            "end": 127.8,
+            "text": " I will enter and after this I will say that you can drive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 127.8,
+            "end": 131.8,
+            "text": " And after this, see I will write the program first."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 131.8,
+            "end": 136.8,
+            "text": " After that, I will explain to you one by one what is what, what space is given, what is indentation."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 136.8,
+            "end": 138.8,
+            "text": " You can not drive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 138.8,
+            "end": 141.8,
+            "text": " Suppose I wrote 9 in enter your age."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 141.8,
+            "end": 142.8,
+            "text": " Your age is 9."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 142.8,
+            "end": 146.8,
+            "text": " I am running the program again with these two if else statements."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 146.8,
+            "end": 149.8,
+            "text": " If I wrote 9 and hit enter, then see you can not drive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 149.8,
+            "end": 152.8,
+            "text": " But if I write 90 or 78."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 152.8,
+            "end": 155.8,
+            "text": " The program has not run yet."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 155.8,
+            "end": 157.8,
+            "text": " If I write 78."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 158.8,
+            "end": 160.8,
+            "text": " In fact, I have given a very big number."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 160.8,
+            "end": 163.8,
+            "text": " I wrote 76, your age is 76."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 163.8,
+            "end": 165.8,
+            "text": " You can drive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 165.8,
+            "end": 169.8,
+            "text": " I will give a little space here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 169.8,
+            "end": 173.8,
+            "text": " So based on input, we have determined here that a person can drive or not."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 173.8,
+            "end": 176.8,
+            "text": " And now I would like to come here, the tutorial I have written."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 176.8,
+            "end": 180.8,
+            "text": " Sometimes the program needs to check the evaluation of a certain expression."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 180.8,
+            "end": 182.8,
+            "text": " Whether the expression evaluates to true or false."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 182.8,
+            "end": 186.8,
+            "text": " Now what happens is that these are our conditional operators."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 186.8,
+            "end": 191.8,
+            "text": " Greater than, less than, equal to, greater than, double equals to, greater than, equal to."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 191.8,
+            "end": 193.8,
+            "text": " Equal to is not a conditional operator."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 193.8,
+            "end": 195.8,
+            "text": " If I want to check the equality, then I will do it with double equal to."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 195.8,
+            "end": 198.8,
+            "text": " First of all, I tell you about the conditional operators."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 201.8,
+            "end": 203.8,
+            "text": " I tell you about the conditional operators."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 203.8,
+            "end": 210.8,
+            "text": " Greater than, less than, greater than or equal to, less than or equal to."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 211.8,
+            "end": 214.8,
+            "text": " And after this, double equal to means equal to."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 214.8,
+            "end": 217.8,
+            "text": " It checks whether two numbers are equal or not."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 217.8,
+            "end": 219.8,
+            "text": " So I will show you an example."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 219.8,
+            "end": 221.8,
+            "text": " I will just print a is greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 221.8,
+            "end": 225.8,
+            "text": " And I will just print a is less than or equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 227.8,
+            "end": 231.8,
+            "text": " And after this I will print a is double equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 231.8,
+            "end": 235.8,
+            "text": " And after this I will print a is not equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 235.8,
+            "end": 238.8,
+            "text": " This not equal to is also our conditional operator."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 239.8,
+            "end": 241.8,
+            "text": " Now I will print this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 241.8,
+            "end": 244.8,
+            "text": " Now I am taking the age dynamically as an input from the user."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 244.8,
+            "end": 246.8,
+            "text": " Suppose I want to keep the age 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 246.8,
+            "end": 248.8,
+            "text": " I have kept the age 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 248.8,
+            "end": 249.8,
+            "text": " So you see what will happen."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 249.8,
+            "end": 252.8,
+            "text": " Is age greater than 18?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 252.8,
+            "end": 254.8,
+            "text": " No, it is not greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 254.8,
+            "end": 255.8,
+            "text": " Even if it is 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 255.8,
+            "end": 258.8,
+            "text": " If it is 18, then greater than 18 will not be true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 258.8,
+            "end": 260.8,
+            "text": " After this, you see less than equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 260.8,
+            "end": 262.8,
+            "text": " Is less than equal to 18?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 262.8,
+            "end": 263.8,
+            "text": " Yes, it is 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 263.8,
+            "end": 265.8,
+            "text": " Where is less than or equal to?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 265.8,
+            "end": 269.8,
+            "text": " It is also fine if less than or equal to."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 269.8,
+            "end": 272.8,
+            "text": " So this will evaluate to true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 272.8,
+            "end": 274.8,
+            "text": " Is age equal to 18?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 274.8,
+            "end": 275.8,
+            "text": " Exactly equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 275.8,
+            "end": 276.8,
+            "text": " Yes, that's true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 276.8,
+            "end": 278.8,
+            "text": " So true is printed here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 278.8,
+            "end": 280.8,
+            "text": " This is our Boolean type return."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 280.8,
+            "end": 284.8,
+            "text": " a is less than equal to greater than equal to double equal to."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 284.8,
+            "end": 285.8,
+            "text": " a is greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 285.8,
+            "end": 287.8,
+            "text": " This is our Boolean type return."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 287.8,
+            "end": 289.8,
+            "text": " a is not equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 289.8,
+            "end": 290.8,
+            "text": " Is this true?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 290.8,
+            "end": 291.8,
+            "text": " No, this is not true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 291.8,
+            "end": 293.8,
+            "text": " a is actually equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 293.8,
+            "end": 295.8,
+            "text": " So these are our conditional operators."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 295.8,
+            "end": 296.8,
+            "text": " I will comment this out."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 296.8,
+            "end": 297.8,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 297.8,
+            "end": 301.8,
+            "text": " Our if statement takes the conditional operator."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 301.8,
+            "end": 305.8,
+            "text": " That is, a condition which will be evaluated in true or false."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 305.8,
+            "end": 306.8,
+            "text": " It looks at that."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 306.8,
+            "end": 309.8,
+            "text": " And after seeing, if this thing is true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 309.8,
+            "end": 311.8,
+            "text": " That is, if age is greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 311.8,
+            "end": 313.8,
+            "text": " Then this block of code prints."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 313.8,
+            "end": 317.8,
+            "text": " And if this is not true, then this block of code prints."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 317.8,
+            "end": 319.8,
+            "text": " But it will never print both together."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 319.8,
+            "end": 322.8,
+            "text": " Either it will go inside if or else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 322.8,
+            "end": 323.8,
+            "text": " It will go inside one of these two."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 323.8,
+            "end": 325.8,
+            "text": " Now you must be thinking what is this colon?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 325.8,
+            "end": 327.8,
+            "text": " And why have I given this space?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 327.8,
+            "end": 328.8,
+            "text": " Why can't we remove this space?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 328.8,
+            "end": 332.8,
+            "text": " Now see, as soon as I removed the space, I got to see the error here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 332.8,
+            "end": 334.8,
+            "text": " This space is called indentation in Python."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 334.8,
+            "end": 337.8,
+            "text": " And modern IDEs, whether you use VS code."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 337.8,
+            "end": 339.8,
+            "text": " You use PyCharm."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 339.8,
+            "end": 340.8,
+            "text": " You are also using Raplet."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 340.8,
+            "end": 344.8,
+            "text": " If you hit enter, then automatically this space will give you."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 344.8,
+            "end": 347.8,
+            "text": " This space is called indentation in Python."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 347.8,
+            "end": 351.8,
+            "text": " Indentation means that you people are starting a block."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 351.8,
+            "end": 353.8,
+            "text": " If you are coming from C language, then you understand something like this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 353.8,
+            "end": 355.8,
+            "text": " We do not use curly brackets here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 355.8,
+            "end": 357.8,
+            "text": " We only tell by spaces here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 357.8,
+            "end": 360.8,
+            "text": " By putting a colon that we have entered this block."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 360.8,
+            "end": 362.8,
+            "text": " Here after if we put a colon."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 362.8,
+            "end": 364.8,
+            "text": " And after that we have given a space."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 364.8,
+            "end": 366.8,
+            "text": " That is, we have entered inside this if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 366.8,
+            "end": 368.8,
+            "text": " I will hit enter here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 368.8,
+            "end": 371.8,
+            "text": " If I write print yes, then we are still inside if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 371.8,
+            "end": 373.8,
+            "text": " If I print no here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 373.8,
+            "end": 375.8,
+            "text": " Then we are still inside else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 375.8,
+            "end": 377.8,
+            "text": " Because we started inside else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 377.8,
+            "end": 378.8,
+            "text": " This is inside else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 378.8,
+            "end": 379.8,
+            "text": " This is inside else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 379.8,
+            "end": 381.8,
+            "text": " Now you people tell me by commenting."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 381.8,
+            "end": 383.8,
+            "text": " Is this inside else?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 383.8,
+            "end": 385.8,
+            "text": " Is this inside else?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 385.8,
+            "end": 387.8,
+            "text": " No, it is inside else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 387.8,
+            "end": 390.8,
+            "text": " So if the code inside else is being evaluated."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 390.8,
+            "end": 392.8,
+            "text": " This code is being executed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 392.8,
+            "end": 396.8,
+            "text": " After that, you people will get this thing printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 396.8,
+            "end": 398.8,
+            "text": " If not, then also it will be printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 398.8,
+            "end": 400.8,
+            "text": " That is, whether the code inside else is being executed or not."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 400.8,
+            "end": 402.8,
+            "text": " This has no meaning."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 402.8,
+            "end": 403.8,
+            "text": " This code will always be executed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 403.8,
+            "end": 404.8,
+            "text": " I will do it and show."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 404.8,
+            "end": 405.8,
+            "text": " See if age is greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 405.8,
+            "end": 407.8,
+            "text": " Once I take greater than 18 age."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 407.8,
+            "end": 410.8,
+            "text": " Suppose I take 48."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 410.8,
+            "end": 412.8,
+            "text": " Will this print for age 48?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 412.8,
+            "end": 413.8,
+            "text": " Yes it will."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 413.8,
+            "end": 415.8,
+            "text": " Because it has no meaning from if or else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 415.8,
+            "end": 417.8,
+            "text": " This is our written statement."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 417.8,
+            "end": 419.8,
+            "text": " So see you people are printing the code inside else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 419.8,
+            "end": 421.8,
+            "text": " Sorry, the code inside if is being printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 421.8,
+            "end": 422.8,
+            "text": " Because it is greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 422.8,
+            "end": 424.8,
+            "text": " You can drive and yes."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 424.8,
+            "end": 426.8,
+            "text": " And after that you see this is also being printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 426.8,
+            "end": 428.8,
+            "text": " But if I take an age like this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 428.8,
+            "end": 429.8,
+            "text": " Suppose I take 8."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 429.8,
+            "end": 431.8,
+            "text": " Which is less than 18 obviously."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 431.8,
+            "end": 433.8,
+            "text": " Then if I run it, then see."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 433.8,
+            "end": 435.8,
+            "text": " 9 was also printed and this was also printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 435.8,
+            "end": 437.8,
+            "text": " But if I put this inside."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 437.8,
+            "end": 439.8,
+            "text": " Else statement."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 439.8,
+            "end": 441.8,
+            "text": " Then you people see that this has become a part of else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 441.8,
+            "end": 443.8,
+            "text": " Because I have given an indentation here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 443.8,
+            "end": 445.8,
+            "text": " I will not call it space."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 445.8,
+            "end": 447.8,
+            "text": " Now remember I will say indentation."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 447.8,
+            "end": 449.8,
+            "text": " Then when I say indentation, you understand who I am talking about."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 449.8,
+            "end": 451.8,
+            "text": " I have entered the else block."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 451.8,
+            "end": 453.8,
+            "text": " I have entered the else block."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 453.8,
+            "end": 455.8,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 455.8,
+            "end": 457.8,
+            "text": " And because I have entered the else block."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 457.8,
+            "end": 459.8,
+            "text": " That's why now if age."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 459.8,
+            "end": 461.8,
+            "text": " If not greater than 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 461.8,
+            "end": 463.8,
+            "text": " Then this will be printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 463.8,
+            "end": 465.8,
+            "text": " But if I put greater than 18 age."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 465.8,
+            "end": 467.8,
+            "text": " Then this will not be printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 467.8,
+            "end": 469.8,
+            "text": " You see for 78."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 469.8,
+            "end": 471.8,
+            "text": " For 78 age you see here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 471.8,
+            "end": 473.8,
+            "text": " Yes is being printed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 473.8,
+            "end": 475.8,
+            "text": " This is not being printed because this is now a part of else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 475.8,
+            "end": 477.8,
+            "text": " The way we saw the if else statement."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 477.8,
+            "end": 479.8,
+            "text": " Similarly we have an else if statement."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 479.8,
+            "end": 481.8,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 481.8,
+            "end": 483.8,
+            "text": " We also have a nested if else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 483.8,
+            "end": 485.8,
+            "text": " So I will talk about everyone in this video."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 485.8,
+            "end": 487.8,
+            "text": " For you people."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 487.8,
+            "end": 489.8,
+            "text": " I have written everything."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 489.8,
+            "end": 491.8,
+            "text": " If evaluate is true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 491.8,
+            "end": 493.8,
+            "text": " Otherwise it will go inside else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 493.8,
+            "end": 495.8,
+            "text": " I have written a simple thing."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 495.8,
+            "end": 497.8,
+            "text": " Let's do one thing."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 497.8,
+            "end": 499.8,
+            "text": " Let's make a new file in repl."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 499.8,
+            "end": 501.8,
+            "text": " I was working with only one file."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 501.8,
+            "end": 503.8,
+            "text": " But now I will make files."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 503.8,
+            "end": 505.8,
+            "text": " I will make a file named if else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 505.8,
+            "end": 507.8,
+            "text": " I have made a file named if else.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 507.8,
+            "end": 509.8,
+            "text": " I will copy it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 509.8,
+            "end": 511.8,
+            "text": " I will paste it here and run it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 511.8,
+            "end": 513.8,
+            "text": " What is being said here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 513.8,
+            "end": 515.8,
+            "text": " Apple's price is 200."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 515.8,
+            "end": 517.8,
+            "text": " Budget is 200."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 517.8,
+            "end": 519.8,
+            "text": " In fact, I have run the main."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 519.8,
+            "end": 521.8,
+            "text": " In fact, in the template of apple."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 521.8,
+            "end": 523.8,
+            "text": " In this, the main.py file is run."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 523.8,
+            "end": 525.8,
+            "text": " So what I will do."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 525.8,
+            "end": 527.8,
+            "text": " Here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 527.8,
+            "end": 529.8,
+            "text": " I will do one thing."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 529.8,
+            "end": 531.8,
+            "text": " I want to open the shell."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 531.8,
+            "end": 533.8,
+            "text": " I will write here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 533.8,
+            "end": 535.8,
+            "text": " python if else.py"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 535.8,
+            "end": 537.8,
+            "text": " If else.py"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 537.8,
+            "end": 539.8,
+            "text": " Alexa do not add apples to the cart."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 539.8,
+            "end": 541.8,
+            "text": " I can see here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 541.8,
+            "end": 543.8,
+            "text": " I will show you why I can see it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 543.8,
+            "end": 545.8,
+            "text": " I will keep the shell aside."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 545.8,
+            "end": 547.8,
+            "text": " I want to tell you why I can see it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 547.8,
+            "end": 549.8,
+            "text": " The price was 210."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 549.8,
+            "end": 551.8,
+            "text": " After this, you see here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 551.8,
+            "end": 553.8,
+            "text": " Budget was 200."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 553.8,
+            "end": 555.8,
+            "text": " If the budget is smaller than the price."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 555.8,
+            "end": 557.8,
+            "text": " So obviously."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 557.8,
+            "end": 559.8,
+            "text": " If the budget is bigger than the price."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 559.8,
+            "end": 561.8,
+            "text": " I can buy."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 561.8,
+            "end": 563.8,
+            "text": " I am saying Alexa add 1 kg."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 563.8,
+            "end": 565.8,
+            "text": " Otherwise I am saying do not add."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 565.8,
+            "end": 567.8,
+            "text": " Here I have used if else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 567.8,
+            "end": 569.8,
+            "text": " A very simple example."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 569.8,
+            "end": 571.8,
+            "text": " We took here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 571.8,
+            "end": 573.8,
+            "text": " We will move forward."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 573.8,
+            "end": 575.8,
+            "text": " Now we will see about the elif statement."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 575.8,
+            "end": 577.8,
+            "text": " If I want to execute more than one statement."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 577.8,
+            "end": 579.8,
+            "text": " Based on certain conditions."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 579.8,
+            "end": 581.8,
+            "text": " Suppose."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 581.8,
+            "end": 583.8,
+            "text": " If the budget is 200."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 583.8,
+            "end": 585.8,
+            "text": " And the price is 210."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 585.8,
+            "end": 587.8,
+            "text": " So this budget is very close."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 587.8,
+            "end": 589.8,
+            "text": " So I do not want to buy."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 589.8,
+            "end": 591.8,
+            "text": " 200 rupees apples."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 591.8,
+            "end": 593.8,
+            "text": " If the apples are 190."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 593.8,
+            "end": 595.8,
+            "text": " I will do 190."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 595.8,
+            "end": 597.8,
+            "text": " I do not want to buy."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 597.8,
+            "end": 599.8,
+            "text": " I will do one thing."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 599.8,
+            "end": 601.8,
+            "text": " If the apple price is less than or equal to the budget."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 601.8,
+            "end": 603.8,
+            "text": " And with that."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 603.8,
+            "end": 605.8,
+            "text": " I want to check."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 605.8,
+            "end": 607.8,
+            "text": " Or I will say."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 607.8,
+            "end": 609.8,
+            "text": " Budget minus apple price."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 609.8,
+            "end": 611.8,
+            "text": " So basically what I am doing here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 611.8,
+            "end": 613.8,
+            "text": " Budget minus apple price."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 613.8,
+            "end": 615.8,
+            "text": " Is greater than."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 615.8,
+            "end": 617.8,
+            "text": " The money I have."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 617.8,
+            "end": 619.8,
+            "text": " Suppose I have 20,000 rupees."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 619.8,
+            "end": 621.8,
+            "text": " And the apple is 190."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 621.8,
+            "end": 623.8,
+            "text": " So it does not make any difference."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 623.8,
+            "end": 625.8,
+            "text": " If I have the remaining money."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 625.8,
+            "end": 627.8,
+            "text": " That is, this is the money that will be left after buying the apple."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 627.8,
+            "end": 629.8,
+            "text": " My budget is in my pocket."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 629.8,
+            "end": 631.8,
+            "text": " Suppose I have 10 apples."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 631.8,
+            "end": 633.8,
+            "text": " Suppose I have 10 apples."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 633.8,
+            "end": 635.8,
+            "text": " And I have 200 rupees in my pocket."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 635.8,
+            "end": 637.8,
+            "text": " So 190 is left in my pocket."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 637.8,
+            "end": 639.8,
+            "text": " If it is greater than as long as 50."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 639.8,
+            "end": 641.8,
+            "text": " I will buy the apples."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 641.8,
+            "end": 643.8,
+            "text": " But."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 643.8,
+            "end": 645.8,
+            "text": " But if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 645.8,
+            "end": 647.8,
+            "text": " Budget minus apple price."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 647.8,
+            "end": 649.8,
+            "text": " Is greater than 20."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 649.8,
+            "end": 651.8,
+            "text": " If it is greater than 20."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 651.8,
+            "end": 653.8,
+            "text": " Or greater than 70."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 653.8,
+            "end": 655.8,
+            "text": " Then what I will do."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 655.8,
+            "end": 657.8,
+            "text": " I will print."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 657.8,
+            "end": 659.8,
+            "text": " It's ok you can buy."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 659.8,
+            "end": 661.8,
+            "text": " Now I am printing."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 661.8,
+            "end": 663.8,
+            "text": " If I run it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 663.8,
+            "end": 665.8,
+            "text": " Then you see that it is 190."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 665.8,
+            "end": 667.8,
+            "text": " In fact, I have to run it from shell."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 667.8,
+            "end": 669.8,
+            "text": " Python if else.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 669.8,
+            "end": 671.8,
+            "text": " Add 1 kg apples to the cart."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 671.8,
+            "end": 673.8,
+            "text": " So what happened that this condition came true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 673.8,
+            "end": 675.8,
+            "text": " So it executed it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 675.8,
+            "end": 677.8,
+            "text": " If this condition came false."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 677.8,
+            "end": 679.8,
+            "text": " Then it would have checked it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 679.8,
+            "end": 681.8,
+            "text": " Let me change the example."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 681.8,
+            "end": 683.8,
+            "text": " And take a good example."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 683.8,
+            "end": 685.8,
+            "text": " So what I will do."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 685.8,
+            "end": 687.8,
+            "text": " I will revert the program."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 687.8,
+            "end": 689.8,
+            "text": " And I will copy it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 689.8,
+            "end": 691.8,
+            "text": " And take a good example of elif statements."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 691.8,
+            "end": 693.8,
+            "text": " So here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 693.8,
+            "end": 695.8,
+            "text": " If else statements."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 695.8,
+            "end": 697.8,
+            "text": " Along with if else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 697.8,
+            "end": 699.8,
+            "text": " So I will copy it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 699.8,
+            "end": 701.8,
+            "text": " And I will make a program with the name of elif.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 701.8,
+            "end": 703.8,
+            "text": " Ok."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 703.8,
+            "end": 705.8,
+            "text": " So you can see here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 705.8,
+            "end": 707.8,
+            "text": " A program is made with the name of elif.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 707.8,
+            "end": 709.8,
+            "text": " Num value is 0."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 709.8,
+            "end": 711.8,
+            "text": " Let's take the value of num from the user."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 711.8,
+            "end": 713.8,
+            "text": " And enter the value."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 713.8,
+            "end": 715.8,
+            "text": " Enter the value of num."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 715.8,
+            "end": 717.8,
+            "text": " I have done something like this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 717.8,
+            "end": 719.8,
+            "text": " If num is less than 0."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 719.8,
+            "end": 721.8,
+            "text": " Then number is negative."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 721.8,
+            "end": 723.8,
+            "text": " If it is equal to 0."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 723.8,
+            "end": 725.8,
+            "text": " Then it is positive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 725.8,
+            "end": 727.8,
+            "text": " And if I run it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 727.8,
+            "end": 729.8,
+            "text": " I will write python."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 729.8,
+            "end": 731.8,
+            "text": " And I will write elif.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 731.8,
+            "end": 733.8,
+            "text": " And it will run."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 733.8,
+            "end": 735.8,
+            "text": " Enter the value of num."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 735.8,
+            "end": 737.8,
+            "text": " I will run this program again."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 737.8,
+            "end": 739.8,
+            "text": " And I will write minus 8."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 739.8,
+            "end": 741.8,
+            "text": " Number is negative."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 741.8,
+            "end": 743.8,
+            "text": " And if I give 0."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 743.8,
+            "end": 745.8,
+            "text": " How does this work?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 745.8,
+            "end": 747.8,
+            "text": " First check the condition of if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 747.8,
+            "end": 749.8,
+            "text": " If it is true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 749.8,
+            "end": 751.8,
+            "text": " Then only one of these three will be executed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 751.8,
+            "end": 753.8,
+            "text": " Which is if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 753.8,
+            "end": 755.8,
+            "text": " If condition of if is true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 755.8,
+            "end": 757.8,
+            "text": " But if this condition is not true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 757.8,
+            "end": 759.8,
+            "text": " Then it will go to the condition of elif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 759.8,
+            "end": 761.8,
+            "text": " And will try to match it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 761.8,
+            "end": 763.8,
+            "text": " If there was another elif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 763.8,
+            "end": 765.8,
+            "text": " Then it would also try to check it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 765.8,
+            "end": 767.8,
+            "text": " If num is equal to."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 767.8,
+            "end": 769.8,
+            "text": " Minus 9999."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 769.8,
+            "end": 771.8,
+            "text": " Ok."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 771.8,
+            "end": 773.8,
+            "text": " Suppose it is minus 9999."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 773.8,
+            "end": 775.8,
+            "text": " Or I will write plus 9999."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 775.8,
+            "end": 777.8,
+            "text": " Because if it is minus 9999."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 777.8,
+            "end": 779.8,
+            "text": " Then my if will stop here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 779.8,
+            "end": 781.8,
+            "text": " Suppose I do this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 781.8,
+            "end": 783.8,
+            "text": " Else number is positive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 783.8,
+            "end": 785.8,
+            "text": " Now let's run this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 785.8,
+            "end": 787.8,
+            "text": " And see if I do 9999."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 787.8,
+            "end": 789.8,
+            "text": " Then number is special."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 789.8,
+            "end": 791.8,
+            "text": " So how does this work?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 791.8,
+            "end": 793.8,
+            "text": " Now see here it starts with if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 793.8,
+            "end": 795.8,
+            "text": " It will check the condition of if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 795.8,
+            "end": 797.8,
+            "text": " If the condition of if is true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 797.8,
+            "end": 799.8,
+            "text": " Then it will jump from here to here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 799.8,
+            "end": 801.8,
+            "text": " Suppose I write here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 801.8,
+            "end": 803.8,
+            "text": " I am happy now."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 803.8,
+            "end": 805.8,
+            "text": " So this program will be happy."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 805.8,
+            "end": 807.8,
+            "text": " It will say that I wanted to match this condition."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 807.8,
+            "end": 809.8,
+            "text": " I got it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 809.8,
+            "end": 811.8,
+            "text": " And once its condition is matched."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 811.8,
+            "end": 813.8,
+            "text": " Then it is so greedy that it does not even look at the rest of the people."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 813.8,
+            "end": 815.8,
+            "text": " If its work is done."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 815.8,
+            "end": 817.8,
+            "text": " Then it will not get it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 817.8,
+            "end": 819.8,
+            "text": " It should only work."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 819.8,
+            "end": 821.8,
+            "text": " First it will go to the if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 821.8,
+            "end": 823.8,
+            "text": " It will say that if condition match."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 823.8,
+            "end": 825.8,
+            "text": " If will say no I did not do it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 825.8,
+            "end": 827.8,
+            "text": " My condition is written as less than zero."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 827.8,
+            "end": 829.8,
+            "text": " You are 9999."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 829.8,
+            "end": 831.8,
+            "text": " Then it will say."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 831.8,
+            "end": 833.8,
+            "text": " Equal to equal to zero."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 833.8,
+            "end": 835.8,
+            "text": " Please match my condition."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 835.8,
+            "end": 837.8,
+            "text": " It will say no I am equal to equal to zero."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 837.8,
+            "end": 839.8,
+            "text": " I can not match your condition."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 839.8,
+            "end": 841.8,
+            "text": " Then it will come here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 841.8,
+            "end": 843.8,
+            "text": " It will say that condition is matching."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 843.8,
+            "end": 845.8,
+            "text": " What is the condition?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 845.8,
+            "end": 847.8,
+            "text": " Double equal to 9999."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 847.8,
+            "end": 849.8,
+            "text": " And it is matching."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 849.8,
+            "end": 851.8,
+            "text": " Because it is matching."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 851.8,
+            "end": 853.8,
+            "text": " It will not go to the else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 853.8,
+            "end": 855.8,
+            "text": " It will jump directly here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 855.8,
+            "end": 857.8,
+            "text": " It is jumping here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 857.8,
+            "end": 859.8,
+            "text": " I am happy now."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 859.8,
+            "end": 861.8,
+            "text": " I will get to see."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 861.8,
+            "end": 863.8,
+            "text": " You will get to see the code inside it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 863.8,
+            "end": 865.8,
+            "text": " And I am happy now."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 865.8,
+            "end": 867.8,
+            "text": " Whatever is executed."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 867.8,
+            "end": 869.8,
+            "text": " Enter the value of number."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 869.8,
+            "end": 871.8,
+            "text": " Number is positive."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 871.8,
+            "end": 873.8,
+            "text": " Enter the value of number."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 873.8,
+            "end": 875.8,
+            "text": " Minus 9."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 875.8,
+            "end": 877.8,
+            "text": " Number is negative."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 877.8,
+            "end": 879.8,
+            "text": " I am happy now."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 879.8,
+            "end": 881.8,
+            "text": " I am happy now."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 881.8,
+            "end": 883.8,
+            "text": " This if else ladder."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 883.8,
+            "end": 885.8,
+            "text": " There is no meaning."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 885.8,
+            "end": 887.8,
+            "text": " There is no meaning."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 887.8,
+            "end": 889.8,
+            "text": " If, else, alif, alif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 889.8,
+            "end": 891.8,
+            "text": " I can put alif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 891.8,
+            "end": 893.8,
+            "text": " And it will check."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 893.8,
+            "end": 895.8,
+            "text": " Till condition matches."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 895.8,
+            "end": 897.8,
+            "text": " This is how it works."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 897.8,
+            "end": 899.8,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 899.8,
+            "end": 901.8,
+            "text": " After this I will make a program."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 901.8,
+            "end": 903.8,
+            "text": " Nested."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 903.8,
+            "end": 905.8,
+            "text": " I will rename it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 905.8,
+            "end": 907.8,
+            "text": " Rename."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 907.8,
+            "end": 909.8,
+            "text": " I will correct the spelling."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 909.8,
+            "end": 911.8,
+            "text": " Python's keyword."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 911.8,
+            "end": 913.8,
+            "text": " Program should not be made in their name."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 913.8,
+            "end": 915.8,
+            "text": " I will rename it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 915.8,
+            "end": 917.8,
+            "text": " Myif.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 917.8,
+            "end": 919.8,
+            "text": " Because if is a keyword in Python."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 919.8,
+            "end": 921.8,
+            "text": " I don't want the keyword to clash."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 921.8,
+            "end": 923.8,
+            "text": " Or the name of the file to clash."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 923.8,
+            "end": 925.8,
+            "text": " There is a very classic error in Python."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 925.8,
+            "end": 927.8,
+            "text": " In which what happens."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 927.8,
+            "end": 929.8,
+            "text": " If you make a file in the name of the module."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 929.8,
+            "end": 931.8,
+            "text": " It does not look in the module."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 931.8,
+            "end": 933.8,
+            "text": " It looks in your file."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 933.8,
+            "end": 935.8,
+            "text": " So whenever you work with a module."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 935.8,
+            "end": 937.8,
+            "text": " Like flask, django, flask.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 937.8,
+            "end": 939.8,
+            "text": " Do not make a program."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 939.8,
+            "end": 941.8,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 941.8,
+            "end": 943.8,
+            "text": " I made it myif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 943.8,
+            "end": 945.8,
+            "text": " Then I made alif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 945.8,
+            "end": 947.8,
+            "text": " I will make it better."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 947.8,
+            "end": 949.8,
+            "text": " I will rename it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 949.8,
+            "end": 951.8,
+            "text": " Myalif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 951.8,
+            "end": 953.8,
+            "text": " Myalif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 953.8,
+            "end": 955.8,
+            "text": " In fact this program."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 955.8,
+            "end": 957.8,
+            "text": " And this program."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 957.8,
+            "end": 959.8,
+            "text": " I will rename it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 959.8,
+            "end": 961.8,
+            "text": " 02."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 961.8,
+            "end": 963.8,
+            "text": " For your convenience."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 963.8,
+            "end": 965.8,
+            "text": " So that you get."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 965.8,
+            "end": 967.8,
+            "text": " Which program you have to run first."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 967.8,
+            "end": 969.8,
+            "text": " I will make a 04."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 969.8,
+            "end": 971.8,
+            "text": " And its name will be nested.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 973.8,
+            "end": 975.8,
+            "text": " I made this program in the name of nested.py."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 975.8,
+            "end": 977.8,
+            "text": " Now what I will do."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 977.8,
+            "end": 979.8,
+            "text": " I will make you about nested iffile statements."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 979.8,
+            "end": 981.8,
+            "text": " Nested iffile statement is nothing."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 981.8,
+            "end": 983.8,
+            "text": " You have put an if in an if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 983.8,
+            "end": 985.8,
+            "text": " And you can do this 10-50 times."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 985.8,
+            "end": 987.8,
+            "text": " Let me explain."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 987.8,
+            "end": 989.8,
+            "text": " What we have written here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 989.8,
+            "end": 991.8,
+            "text": " Num is equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 991.8,
+            "end": 993.8,
+            "text": " If num is less than 0."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 993.8,
+            "end": 995.8,
+            "text": " Then it will execute this code."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 995.8,
+            "end": 997.8,
+            "text": " If on this level of indent."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 997.8,
+            "end": 999.8,
+            "text": " Now understand the concept of level of indent."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 999.8,
+            "end": 1001.8,
+            "text": " This is one level of indent."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1001.8,
+            "end": 1003.8,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1003.8,
+            "end": 1005.8,
+            "text": " Assume num less than 0 which is not."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1005.8,
+            "end": 1007.8,
+            "text": " So it will go to alif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1007.8,
+            "end": 1009.8,
+            "text": " Is num greater than 0?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1009.8,
+            "end": 1011.8,
+            "text": " Yes, num is actually equal to 18."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1011.8,
+            "end": 1013.8,
+            "text": " Which is greater than 0."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1013.8,
+            "end": 1015.8,
+            "text": " So it will go to alif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1015.8,
+            "end": 1017.8,
+            "text": " It will evaluate it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1017.8,
+            "end": 1019.8,
+            "text": " Then it will get an iffile letter again."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1019.8,
+            "end": 1021.8,
+            "text": " It will evaluate it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1021.8,
+            "end": 1023.8,
+            "text": " So if num is less than or equal to 10."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1025.8,
+            "end": 1027.8,
+            "text": " Is num greater than 10 and less than or equal to 20?"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1027.8,
+            "end": 1029.8,
+            "text": " Yes, that's true."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1029.8,
+            "end": 1031.8,
+            "text": " So it will go to this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1031.8,
+            "end": 1033.8,
+            "text": " So this is the second level of indent."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1033.8,
+            "end": 1035.8,
+            "text": " One indent was of this alif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1035.8,
+            "end": 1037.8,
+            "text": " Now it is in the alif inside this alif."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1037.8,
+            "end": 1039.8,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1039.8,
+            "end": 1041.8,
+            "text": " So this way you have to evaluate your programs."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1041.8,
+            "end": 1043.8,
+            "text": " So it will print this."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1043.8,
+            "end": 1045.8,
+            "text": " Num is between 11 to 20."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1045.8,
+            "end": 1047.8,
+            "text": " And after this it will not go to else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1047.8,
+            "end": 1049.8,
+            "text": " And after this it will not go to this else."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1049.8,
+            "end": 1051.8,
+            "text": " This was the else of this if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1051.8,
+            "end": 1053.8,
+            "text": " And this else was of this if."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1053.8,
+            "end": 1055.8,
+            "text": " I hope you are understanding."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1055.8,
+            "end": 1057.8,
+            "text": " Now I will run this program."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1057.8,
+            "end": 1059.8,
+            "text": " And I will show you."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1059.8,
+            "end": 1061.8,
+            "text": " 04 underscore nested 04 tab."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1061.8,
+            "end": 1063.8,
+            "text": " By the way I can complete it with tab."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1063.8,
+            "end": 1065.8,
+            "text": " If you can't see."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1065.8,
+            "end": 1067.8,
+            "text": " Then I will take myself here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1067.8,
+            "end": 1069.8,
+            "text": " I have come here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1069.8,
+            "end": 1071.8,
+            "text": " Now you can see."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1071.8,
+            "end": 1073.8,
+            "text": " In fact I will come up here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1073.8,
+            "end": 1075.8,
+            "text": " I am looking fine here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1075.8,
+            "end": 1077.8,
+            "text": " Now you can see here I have made 04."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1077.8,
+            "end": 1079.8,
+            "text": " Nested.py"
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1079.8,
+            "end": 1081.8,
+            "text": " And see the number is between 11 to 20."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1081.8,
+            "end": 1083.8,
+            "text": " It came here."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1083.8,
+            "end": 1085.8,
+            "text": " I hope you are happy now."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1085.8,
+            "end": 1087.8,
+            "text": " Now you understand."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1087.8,
+            "end": 1089.8,
+            "text": " How this fell self works."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1089.8,
+            "end": 1091.8,
+            "text": " Now even if someone says to me."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1091.8,
+            "end": 1093.8,
+            "text": " We did not understand what is the output."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1093.8,
+            "end": 1095.8,
+            "text": " How does it work."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1095.8,
+            "end": 1097.8,
+            "text": " I would like to tell you that you need to practice."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1097.8,
+            "end": 1099.8,
+            "text": " And practice every topic."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1099.8,
+            "end": 1101.8,
+            "text": " Make some programs."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1101.8,
+            "end": 1103.8,
+            "text": " Solve the coming exercises."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1103.8,
+            "end": 1105.8,
+            "text": " And stay in the course."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1105.8,
+            "end": 1107.8,
+            "text": " No topic is understood."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1107.8,
+            "end": 1109.8,
+            "text": " Watch it again."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1109.8,
+            "end": 1111.8,
+            "text": " If you have to watch it 10 times."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1111.8,
+            "end": 1113.8,
+            "text": " It is worth it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1113.8,
+            "end": 1115.8,
+            "text": " As long as you understand."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1115.8,
+            "end": 1117.8,
+            "text": " It doesn't matter."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1117.8,
+            "end": 1119.8,
+            "text": " You have seen 10 times."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1119.8,
+            "end": 1121.8,
+            "text": " You have written 100 programs."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1121.8,
+            "end": 1123.8,
+            "text": " It doesn't matter."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1123.8,
+            "end": 1125.8,
+            "text": " Do whatever it takes."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1125.8,
+            "end": 1127.8,
+            "text": " If you have successfully."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1127.8,
+            "end": 1129.8,
+            "text": " Made a website."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1129.8,
+            "end": 1131.8,
+            "text": " You have to do machine learning."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1131.8,
+            "end": 1133.8,
+            "text": " You have become a job ready."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1133.8,
+            "end": 1135.8,
+            "text": " So nobody is going to ask you."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1135.8,
+            "end": 1137.8,
+            "text": " How many times you have written a program."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1137.8,
+            "end": 1139.8,
+            "text": " I hope you understand this thing."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1139.8,
+            "end": 1141.8,
+            "text": " If you have not accessed the playlist."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1141.8,
+            "end": 1143.8,
+            "text": " Then do it."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1143.8,
+            "end": 1145.8,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "14",
+            "title": "If_Else_Conditional_Statements_in_Python___Python_Tutorial_-_Day_#14(360p)",
+            "start": 1145.8,
+            "end": 1147.8,
+            "text": " I will see you next time."
+        }
+    ],
+    "text": " Do you remember when it used to rain in our childhood, we used to say that if it rains then we will not go to school. And if it does not rain then we will go to school. In this way, we used to make a decision. We make a lot of decisions in our life. For example, if I am tired then I will not go out to roam. And if I am not tired then I will go out to roam. So this kind of decision making goes on that if you are hungry then order food. If you are not hungry then don't order. If you are hungry and have money in your pocket then order food. Otherwise, control your hunger. Make something at home and eat. So this kind of decision making goes on in our daily life. In our Python programming also to do this kind of decision making, there are if else statements. We can use if, we can use elif, we can use else. How to use all these conditionals in Python programming, I will tell you today. Let's go to the computer screen and let's get started. So guys, I will open my rappel. First of all, it is of day 14. And as you can see here, today's topic is if else statement. Many times in the program, it happens that according to a condition, I will do some work. For example, let's say I take an input from the user. And I say, by the way, I can write int input like this. To take an input as an integer. Because you know that whatever comes from the input, it comes as a string. And if I want to take it in an integer, then I can use the int function. I can do typecasting of these. Suppose I say enter your age. And I am bringing the user's age in A. And I do something like this. Your age is and I will put a comma in some way and print its age. After this, I can display it conditionally if its age is more than 18. That you can drive or you can not drive. One of the two things is fine. Assume that its age is greater than 18. So I will tell him that what you do, I will put a colon like this. I will enter and after this I will say that you can drive. And after this, see I will write the program first. After that, I will explain to you one by one what is what, what space is given, what is indentation. You can not drive. Suppose I wrote 9 in enter your age. Your age is 9. I am running the program again with these two if else statements. If I wrote 9 and hit enter, then see you can not drive. But if I write 90 or 78. The program has not run yet. If I write 78. In fact, I have given a very big number. I wrote 76, your age is 76. You can drive. I will give a little space here. So based on input, we have determined here that a person can drive or not. And now I would like to come here, the tutorial I have written. Sometimes the program needs to check the evaluation of a certain expression. Whether the expression evaluates to true or false. Now what happens is that these are our conditional operators. Greater than, less than, equal to, greater than, double equals to, greater than, equal to. Equal to is not a conditional operator. If I want to check the equality, then I will do it with double equal to. First of all, I tell you about the conditional operators. I tell you about the conditional operators. Greater than, less than, greater than or equal to, less than or equal to. And after this, double equal to means equal to. It checks whether two numbers are equal or not. So I will show you an example. I will just print a is greater than 18. And I will just print a is less than or equal to 18. And after this I will print a is double equal to 18. And after this I will print a is not equal to 18. This not equal to is also our conditional operator. Now I will print this. Now I am taking the age dynamically as an input from the user. Suppose I want to keep the age 18. I have kept the age 18. So you see what will happen. Is age greater than 18? No, it is not greater than 18. Even if it is 18. If it is 18, then greater than 18 will not be true. After this, you see less than equal to 18. Is less than equal to 18? Yes, it is 18. Where is less than or equal to? It is also fine if less than or equal to. So this will evaluate to true. Is age equal to 18? Exactly equal to 18. Yes, that's true. So true is printed here. This is our Boolean type return. a is less than equal to greater than equal to double equal to. a is greater than 18. This is our Boolean type return. a is not equal to 18. Is this true? No, this is not true. a is actually equal to 18. So these are our conditional operators. I will comment this out. I hope you understood. Our if statement takes the conditional operator. That is, a condition which will be evaluated in true or false. It looks at that. And after seeing, if this thing is true. That is, if age is greater than 18. Then this block of code prints. And if this is not true, then this block of code prints. But it will never print both together. Either it will go inside if or else. It will go inside one of these two. Now you must be thinking what is this colon? And why have I given this space? Why can't we remove this space? Now see, as soon as I removed the space, I got to see the error here. This space is called indentation in Python. And modern IDEs, whether you use VS code. You use PyCharm. You are also using Raplet. If you hit enter, then automatically this space will give you. This space is called indentation in Python. Indentation means that you people are starting a block. If you are coming from C language, then you understand something like this. We do not use curly brackets here. We only tell by spaces here. By putting a colon that we have entered this block. Here after if we put a colon. And after that we have given a space. That is, we have entered inside this if. I will hit enter here. If I write print yes, then we are still inside if. If I print no here. Then we are still inside else. Because we started inside else. This is inside else. This is inside else. Now you people tell me by commenting. Is this inside else? Is this inside else? No, it is inside else. So if the code inside else is being evaluated. This code is being executed. After that, you people will get this thing printed. If not, then also it will be printed. That is, whether the code inside else is being executed or not. This has no meaning. This code will always be executed. I will do it and show. See if age is greater than 18. Once I take greater than 18 age. Suppose I take 48. Will this print for age 48? Yes it will. Because it has no meaning from if or else. This is our written statement. So see you people are printing the code inside else. Sorry, the code inside if is being printed. Because it is greater than 18. You can drive and yes. And after that you see this is also being printed. But if I take an age like this. Suppose I take 8. Which is less than 18 obviously. Then if I run it, then see. 9 was also printed and this was also printed. But if I put this inside. Else statement. Then you people see that this has become a part of else. Because I have given an indentation here. I will not call it space. Now remember I will say indentation. Then when I say indentation, you understand who I am talking about. I have entered the else block. I have entered the else block. Okay. And because I have entered the else block. That's why now if age. If not greater than 18. Then this will be printed. But if I put greater than 18 age. Then this will not be printed. You see for 78. For 78 age you see here. Yes is being printed. This is not being printed because this is now a part of else. The way we saw the if else statement. Similarly we have an else if statement. Okay. We also have a nested if else. So I will talk about everyone in this video. For you people. I have written everything. If evaluate is true. Otherwise it will go inside else. I have written a simple thing. Let's do one thing. Let's make a new file in repl. I was working with only one file. But now I will make files. I will make a file named if else. I have made a file named if else.py. I will copy it. I will paste it here and run it. What is being said here. Apple's price is 200. Budget is 200. In fact, I have run the main. In fact, in the template of apple. In this, the main.py file is run. So what I will do. Here. I will do one thing. I want to open the shell. I will write here. python if else.py If else.py Alexa do not add apples to the cart. I can see here. I will show you why I can see it. I will keep the shell aside. I want to tell you why I can see it. The price was 210. After this, you see here. Budget was 200. If the budget is smaller than the price. So obviously. If the budget is bigger than the price. I can buy. I am saying Alexa add 1 kg. Otherwise I am saying do not add. Here I have used if else. A very simple example. We took here. We will move forward. Now we will see about the elif statement. If I want to execute more than one statement. Based on certain conditions. Suppose. If the budget is 200. And the price is 210. So this budget is very close. So I do not want to buy. 200 rupees apples. If the apples are 190. I will do 190. I do not want to buy. I will do one thing. If the apple price is less than or equal to the budget. And with that. I want to check. Or I will say. Budget minus apple price. So basically what I am doing here. Budget minus apple price. Is greater than. The money I have. Suppose I have 20,000 rupees. And the apple is 190. So it does not make any difference. If I have the remaining money. That is, this is the money that will be left after buying the apple. My budget is in my pocket. Suppose I have 10 apples. Suppose I have 10 apples. And I have 200 rupees in my pocket. So 190 is left in my pocket. If it is greater than as long as 50. I will buy the apples. But. But if. Budget minus apple price. Is greater than 20. If it is greater than 20. Or greater than 70. Then what I will do. I will print. It's ok you can buy. Now I am printing. If I run it. Then you see that it is 190. In fact, I have to run it from shell. Python if else.py. Add 1 kg apples to the cart. So what happened that this condition came true. So it executed it. If this condition came false. Then it would have checked it. Let me change the example. And take a good example. So what I will do. I will revert the program. And I will copy it. And take a good example of elif statements. So here. If else statements. Along with if else. So I will copy it. And I will make a program with the name of elif.py. Ok. So you can see here. A program is made with the name of elif.py. Num value is 0. Let's take the value of num from the user. And enter the value. Enter the value of num. I have done something like this. If num is less than 0. Then number is negative. If it is equal to 0. Then it is positive. And if I run it. I will write python. And I will write elif.py. And it will run. Enter the value of num. I will run this program again. And I will write minus 8. Number is negative. And if I give 0. How does this work? First check the condition of if. If it is true. Then only one of these three will be executed. Which is if. If condition of if is true. But if this condition is not true. Then it will go to the condition of elif. And will try to match it. If there was another elif. Then it would also try to check it. If num is equal to. Minus 9999. Ok. Suppose it is minus 9999. Or I will write plus 9999. Because if it is minus 9999. Then my if will stop here. Suppose I do this. Else number is positive. Now let's run this. And see if I do 9999. Then number is special. So how does this work? Now see here it starts with if. It will check the condition of if. If the condition of if is true. Then it will jump from here to here. Suppose I write here. I am happy now. So this program will be happy. It will say that I wanted to match this condition. I got it. And once its condition is matched. Then it is so greedy that it does not even look at the rest of the people. If its work is done. Then it will not get it. It should only work. First it will go to the if. It will say that if condition match. If will say no I did not do it. My condition is written as less than zero. You are 9999. Then it will say. Equal to equal to zero. Please match my condition. It will say no I am equal to equal to zero. I can not match your condition. Then it will come here. It will say that condition is matching. What is the condition? Double equal to 9999. And it is matching. Because it is matching. It will not go to the else. It will jump directly here. It is jumping here. I am happy now. I will get to see. You will get to see the code inside it. And I am happy now. Whatever is executed. Enter the value of number. Number is positive. Enter the value of number. Minus 9. Number is negative. I am happy now. I am happy now. This if else ladder. There is no meaning. There is no meaning. If, else, alif, alif. I can put alif. And it will check. Till condition matches. This is how it works. I hope you understood. After this I will make a program. Nested. I will rename it. Rename. I will correct the spelling. Python's keyword. Program should not be made in their name. I will rename it. Myif.py. Because if is a keyword in Python. I don't want the keyword to clash. Or the name of the file to clash. There is a very classic error in Python. In which what happens. If you make a file in the name of the module. It does not look in the module. It looks in your file. So whenever you work with a module. Like flask, django, flask.py. Do not make a program. I hope you understood. I made it myif. Then I made alif. I will make it better. I will rename it. Myalif. Myalif. In fact this program. And this program. I will rename it. 02. For your convenience. So that you get. Which program you have to run first. I will make a 04. And its name will be nested.py. I made this program in the name of nested.py. Now what I will do. I will make you about nested iffile statements. Nested iffile statement is nothing. You have put an if in an if. And you can do this 10-50 times. Let me explain. What we have written here. Num is equal to 18. If num is less than 0. Then it will execute this code. If on this level of indent. Now understand the concept of level of indent. This is one level of indent. Okay. Assume num less than 0 which is not. So it will go to alif. Is num greater than 0? Yes, num is actually equal to 18. Which is greater than 0. So it will go to alif. It will evaluate it. Then it will get an iffile letter again. It will evaluate it. So if num is less than or equal to 10. Is num greater than 10 and less than or equal to 20? Yes, that's true. So it will go to this. So this is the second level of indent. One indent was of this alif. Now it is in the alif inside this alif. Okay. So this way you have to evaluate your programs. So it will print this. Num is between 11 to 20. And after this it will not go to else. And after this it will not go to this else. This was the else of this if. And this else was of this if. I hope you are understanding. Now I will run this program. And I will show you. 04 underscore nested 04 tab. By the way I can complete it with tab. If you can't see. Then I will take myself here. I have come here. Now you can see. In fact I will come up here. I am looking fine here. Now you can see here I have made 04. Nested.py And see the number is between 11 to 20. It came here. I hope you are happy now. Now you understand. How this fell self works. Now even if someone says to me. We did not understand what is the output. How does it work. I would like to tell you that you need to practice. And practice every topic. Make some programs. Solve the coming exercises. And stay in the course. No topic is understood. Watch it again. If you have to watch it 10 times. It is worth it. As long as you understand. It doesn't matter. You have seen 10 times. You have written 100 programs. It doesn't matter. Do whatever it takes. If you have successfully. Made a website. You have to do machine learning. You have become a job ready. So nobody is going to ask you. How many times you have written a program. I hope you understand this thing. If you have not accessed the playlist. Then do it. Thank you so much for watching this video. I will see you next time."
+}

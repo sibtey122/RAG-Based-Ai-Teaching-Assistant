@@ -1,0 +1,3022 @@
+{
+    "chunks": [
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 0.0,
+            "end": 3.12,
+            "text": " I'm enjoying this 100 days of code python series"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 3.12,
+            "end": 5.12,
+            "text": " In today's video, I'll tell you"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 5.12,
+            "end": 9.44,
+            "text": " When and why do we use break and continue statements in python"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 9.44,
+            "end": 11.44,
+            "text": " Whenever we use any loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 11.44,
+            "end": 15.040000000000001,
+            "text": " We sometimes want this loop to end here and exit"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 15.040000000000001,
+            "end": 16.8,
+            "text": " In this case, we use break"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 16.8,
+            "end": 20.64,
+            "text": " Sometimes we want to skip a particular iteration of a loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 20.64,
+            "end": 22.400000000000002,
+            "text": " Then we use continue"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 22.400000000000002,
+            "end": 24.32,
+            "text": " But it won't be understood so well"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 24.32,
+            "end": 27.12,
+            "text": " So let's go to the computer screen and let's get started"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 30.0,
+            "end": 38.8,
+            "text": " So guys, as I told you in the last video"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 38.8,
+            "end": 41.6,
+            "text": " That I will tell you about break and continue"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 41.6,
+            "end": 45.04,
+            "text": " See loops work iteration by iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 45.04,
+            "end": 47.44,
+            "text": " You will see one iteration being executed first"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 47.44,
+            "end": 48.879999999999995,
+            "text": " Then the next iteration will come"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 48.879999999999995,
+            "end": 51.120000000000005,
+            "text": " Then the next iteration will come"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 51.120000000000005,
+            "end": 59.120000000000005,
+            "text": " Sometimes you want to exit a loop on a particular iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 59.36,
+            "end": 67.44,
+            "text": " And sometimes you want to skip a loop on a particular iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 67.44,
+            "end": 68.96,
+            "text": " Just for that iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 68.96,
+            "end": 71.67999999999999,
+            "text": " Skip the code of the loop body"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 71.67999999999999,
+            "end": 74.47999999999999,
+            "text": " And continue from the next iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 74.47999999999999,
+            "end": 79.28,
+            "text": " So this is how we do it through break and continue statements"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 79.28,
+            "end": 81.03999999999999,
+            "text": " Let's see how it works"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 81.03999999999999,
+            "end": 85.75999999999999,
+            "text": " So first of all, I will open my main.py file"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 85.75999999999999,
+            "end": 88.72,
+            "text": " So you know what is the best thing about rapnet"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 88.8,
+            "end": 90.4,
+            "text": " I can take this console here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 90.4,
+            "end": 91.92,
+            "text": " It has such a smooth navigation"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 91.92,
+            "end": 92.88,
+            "text": " I will close it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 92.88,
+            "end": 95.44,
+            "text": " And all the things are open side by side"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 95.44,
+            "end": 96.4,
+            "text": " It's really good"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 96.4,
+            "end": 97.76,
+            "text": " Now you guys see here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 97.76,
+            "end": 101.92,
+            "text": " Break statement enables a program to skip over a part of the code"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 101.92,
+            "end": 105.52,
+            "text": " The break statement terminates the very loop it lies within"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 105.52,
+            "end": 108.4,
+            "text": " Which means it breaks any loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 108.4,
+            "end": 112.64,
+            "text": " Now see, let's say I wrote for i in range 12"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 112.64,
+            "end": 115.68,
+            "text": " And I write print i here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 115.68,
+            "end": 117.2,
+            "text": " And I am writing print i"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 117.28,
+            "end": 121.68,
+            "text": " Or let's say I am writing print 5 multiplied by i"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 121.68,
+            "end": 124.48,
+            "text": " So I will write 5 multiplied by"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 124.48,
+            "end": 126.56,
+            "text": " And I will write i"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 126.56,
+            "end": 129.36,
+            "text": " And in fact I will do something like this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 129.36,
+            "end": 132.56,
+            "text": " i and then I will write is equal to"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 132.56,
+            "end": 136.16,
+            "text": " And basically you know what I am doing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 136.16,
+            "end": 139.68,
+            "text": " I am trying to generate a 5 tree table"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 139.68,
+            "end": 142.8,
+            "text": " And I will write 5 multiplied by i plus 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 142.8,
+            "end": 144.0,
+            "text": " In fact let's do i plus 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 144.0,
+            "end": 145.04,
+            "text": " Otherwise it will start from 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 145.2,
+            "end": 148.32,
+            "text": " Or if you want to take the multiplication table from 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 148.32,
+            "end": 149.35999999999999,
+            "text": " Then you can take it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 149.35999999999999,
+            "end": 150.0,
+            "text": " It's not a big deal"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 150.0,
+            "end": 152.56,
+            "text": " Now see I have printed the multiplication table here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 152.56,
+            "end": 154.56,
+            "text": " In fact I should have removed this space"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 154.56,
+            "end": 156.39999999999998,
+            "text": " And you can do i plus 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 156.39999999999998,
+            "end": 158.23999999999998,
+            "text": " Otherwise it stays in the heart"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 158.23999999999998,
+            "end": 160.07999999999998,
+            "text": " It doesn't look good"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 160.07999999999998,
+            "end": 161.35999999999999,
+            "text": " Now let's say I want"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 161.35999999999999,
+            "end": 162.56,
+            "text": " For some reason"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 162.56,
+            "end": 164.32,
+            "text": " i is equal to"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 164.32,
+            "end": 165.68,
+            "text": " For 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 165.68,
+            "end": 167.44,
+            "text": " It should work for 2"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 167.44,
+            "end": 168.88,
+            "text": " But it should break after 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 168.88,
+            "end": 171.04,
+            "text": " Otherwise I just want to see it up to here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 171.04,
+            "end": 172.88,
+            "text": " So I can put a condition here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 172.96,
+            "end": 177.35999999999999,
+            "text": " If i is equal to 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 177.35999999999999,
+            "end": 178.16,
+            "text": " Then what should you do"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 178.16,
+            "end": 179.12,
+            "text": " Break it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 180.07999999999998,
+            "end": 181.92,
+            "text": " Now you know what this break statement will do"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 181.92,
+            "end": 183.51999999999998,
+            "text": " Break statement will say"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 183.51999999999998,
+            "end": 185.92,
+            "text": " I am telling in a very basic language"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 185.92,
+            "end": 187.51999999999998,
+            "text": " Break statement will say"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 187.51999999999998,
+            "end": 189.84,
+            "text": " Leave this loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 189.84,
+            "end": 190.32,
+            "text": " What will it say"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 190.32,
+            "end": 191.51999999999998,
+            "text": " Everyone write in the comment below"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 191.51999999999998,
+            "end": 192.8,
+            "text": " Break statement will say"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 192.8,
+            "end": 195.28,
+            "text": " Leave this loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 195.28,
+            "end": 197.6,
+            "text": " Leave this loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 197.6,
+            "end": 200.0,
+            "text": " And here I will print"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 200.08,
+            "end": 201.68,
+            "text": " I will write here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 201.68,
+            "end": 205.76,
+            "text": " Leave the loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 205.76,
+            "end": 206.4,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 206.4,
+            "end": 208.56,
+            "text": " I wrote very basic Hindi"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 208.56,
+            "end": 209.84,
+            "text": " But you must be understanding"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 209.84,
+            "end": 210.88,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 210.88,
+            "end": 212.8,
+            "text": " Leave the loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 212.8,
+            "end": 213.6,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 213.6,
+            "end": 216.24,
+            "text": " And here i is equal to"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 216.24,
+            "end": 217.6,
+            "text": " Break at 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 217.6,
+            "end": 218.16,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 218.16,
+            "end": 220.24,
+            "text": " But we executed i is equal to 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 220.24,
+            "end": 222.16,
+            "text": " For 10 it was into 11"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 222.16,
+            "end": 224.0,
+            "text": " But if I put the same thing up"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 224.0,
+            "end": 224.64,
+            "text": " Here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 224.64,
+            "end": 225.52,
+            "text": " So what will happen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 225.52,
+            "end": 228.08,
+            "text": " That this thing will be executed for i is equal to 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 228.08,
+            "end": 229.68,
+            "text": " It will be executed for i is equal to 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 229.68,
+            "end": 231.36,
+            "text": " It will be executed for i is equal to 2"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 231.36,
+            "end": 233.20000000000002,
+            "text": " It will be executed for i is equal to 3"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 233.20000000000002,
+            "end": 234.48000000000002,
+            "text": " What will be written for 3"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 234.48000000000002,
+            "end": 235.68,
+            "text": " 5 into 4 is equal to"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 235.68,
+            "end": 237.20000000000002,
+            "text": " 5 into 4 which is 20"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 237.20000000000002,
+            "end": 238.0,
+            "text": " 20"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 238.0,
+            "end": 239.76000000000002,
+            "text": " Now I made a mistake here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 239.76000000000002,
+            "end": 241.36,
+            "text": " Table is coming wrong"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 241.36,
+            "end": 243.28,
+            "text": " Because I did not use brackets properly"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 243.28,
+            "end": 244.16,
+            "text": " So what is it doing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 244.16,
+            "end": 246.16,
+            "text": " First it is multiplying 5 with i"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 246.16,
+            "end": 247.92000000000002,
+            "text": " And after that it is adding 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 247.92000000000002,
+            "end": 248.88,
+            "text": " Which is wrong"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 248.88,
+            "end": 250.16,
+            "text": " Now it will be fine"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 250.16,
+            "end": 250.8,
+            "text": " 5"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 250.8,
+            "end": 253.04000000000002,
+            "text": " Oops I made a mistake again"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 253.04000000000002,
+            "end": 254.48000000000002,
+            "text": " I put brackets wrong"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 254.48000000000002,
+            "end": 255.28,
+            "text": " What am I doing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 255.28,
+            "end": 256.32,
+            "text": " What happened to me today"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 256.32,
+            "end": 257.92,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 257.92,
+            "end": 258.64,
+            "text": " Now it is fine"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 258.64,
+            "end": 260.0,
+            "text": " Now the table will be fine"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 260.0,
+            "end": 261.68,
+            "text": " I know the table of 5"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 261.68,
+            "end": 262.96,
+            "text": " Trust me I know"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 262.96,
+            "end": 263.44,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 263.44,
+            "end": 264.8,
+            "text": " 5 into i is equal to 5"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 264.8,
+            "end": 265.28,
+            "text": " 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 265.28,
+            "end": 265.76,
+            "text": " 15"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 265.76,
+            "end": 267.12,
+            "text": " All this came up to 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 267.12,
+            "end": 268.24,
+            "text": " Then it left the loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 268.24,
+            "end": 268.96,
+            "text": " I wrote this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 268.96,
+            "end": 269.52,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 269.52,
+            "end": 270.56,
+            "text": " So what is happening"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 270.56,
+            "end": 272.56,
+            "text": " As soon as i is equal to 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 272.56,
+            "end": 275.03999999999996,
+            "text": " See when i is equal to 9"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 275.03999999999996,
+            "end": 276.15999999999997,
+            "text": " Then this thing will be printed"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 276.15999999999997,
+            "end": 277.44,
+            "text": " Do you believe this or not"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 277.44,
+            "end": 278.47999999999996,
+            "text": " Because when i is equal to 9"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 278.47999999999996,
+            "end": 280.08,
+            "text": " Then 5 into 10 will be displayed here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 280.08,
+            "end": 280.71999999999997,
+            "text": " Or not"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 280.71999999999997,
+            "end": 283.44,
+            "text": " Now as soon as the value of i"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 283.44,
+            "end": 285.2,
+            "text": " Becomes 10 here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 285.2,
+            "end": 287.12,
+            "text": " It will get a break statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 287.2,
+            "end": 290.0,
+            "text": " Break means leave the loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 290.0,
+            "end": 292.24,
+            "text": " Leave the loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 292.24,
+            "end": 294.08,
+            "text": " And it will leave the loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 294.08,
+            "end": 295.28000000000003,
+            "text": " So this happened"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 295.28000000000003,
+            "end": 296.72,
+            "text": " This was the break statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 296.72,
+            "end": 298.64,
+            "text": " Can I use this with while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 298.64,
+            "end": 300.08,
+            "text": " Absolutely I can"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 300.08,
+            "end": 301.12,
+            "text": " Same thing will happen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 301.12,
+            "end": 302.72,
+            "text": " It will leave the loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 302.72,
+            "end": 304.08,
+            "text": " But"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 304.08,
+            "end": 305.68,
+            "text": " What will happen in continue"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 305.68,
+            "end": 308.32,
+            "text": " Leave the iteration and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 308.32,
+            "end": 309.84000000000003,
+            "text": " Now you understand one thing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 309.84000000000003,
+            "end": 311.68,
+            "text": " Whatever I am going to say"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 311.68,
+            "end": 314.0,
+            "text": " It will tell you the break and continue statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 314.0,
+            "end": 316.56,
+            "text": " Break means leave the loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 316.56,
+            "end": 317.92,
+            "text": " And continue means"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 317.92,
+            "end": 320.4,
+            "text": " Leave the iteration and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 320.4,
+            "end": 322.16,
+            "text": " Now leave the loop and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 322.16,
+            "end": 323.68,
+            "text": " And leave the iteration and go"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 323.68,
+            "end": 325.12,
+            "text": " There is a difference"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 325.12,
+            "end": 326.48,
+            "text": " What is the difference"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 326.48,
+            "end": 327.44,
+            "text": " Let's see"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 327.44,
+            "end": 329.6,
+            "text": " Now if I remove it here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 329.6,
+            "end": 330.24,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 330.24,
+            "end": 332.24,
+            "text": " And write continue here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 333.68,
+            "end": 334.24,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 334.24,
+            "end": 335.44,
+            "text": " And here I will write"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 335.44,
+            "end": 336.8,
+            "text": " In fact I"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 336.8,
+            "end": 338.24,
+            "text": " The thing I wrote"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 338.24,
+            "end": 339.04,
+            "text": " This"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 341.2,
+            "end": 342.56,
+            "text": " Yeah okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 343.52,
+            "end": 345.28000000000003,
+            "text": " Ctrl Y"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 345.28000000000003,
+            "end": 346.88,
+            "text": " Ctrl Y okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 346.88,
+            "end": 348.0,
+            "text": " Now I will do one thing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 348.0,
+            "end": 349.36,
+            "text": " I will write continue here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 350.56,
+            "end": 352.56,
+            "text": " And here I will write in English"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 352.56,
+            "end": 354.24,
+            "text": " I will become a little professional here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 354.24,
+            "end": 356.8,
+            "text": " Skip the iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 356.8,
+            "end": 357.52,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 357.52,
+            "end": 358.4,
+            "text": " Now what will happen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 358.4,
+            "end": 360.48,
+            "text": " As soon as i value will be 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 360.48,
+            "end": 362.4,
+            "text": " This iteration will be skipped"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 362.4,
+            "end": 364.08,
+            "text": " Because it is a continue statement here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 364.08,
+            "end": 365.28,
+            "text": " Continue means"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 365.28,
+            "end": 367.12,
+            "text": " Whatever has been executed so far"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 367.12,
+            "end": 367.92,
+            "text": " It should be done"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 367.92,
+            "end": 369.76,
+            "text": " Nothing below it will be executed"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 369.76,
+            "end": 371.04,
+            "text": " For i is equal to 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 371.04,
+            "end": 371.68,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 371.68,
+            "end": 373.68,
+            "text": " And it will go back to the next value"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 373.68,
+            "end": 374.88,
+            "text": " So see what happened here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 374.88,
+            "end": 377.44,
+            "text": " As soon as i is equal to"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 377.44,
+            "end": 379.2,
+            "text": " Here it was 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 379.2,
+            "end": 379.84000000000003,
+            "text": " I do one thing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 379.84000000000003,
+            "end": 381.04,
+            "text": " I will revert it again"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 381.04,
+            "end": 382.08,
+            "text": " I will remove i plus 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 382.08,
+            "end": 383.04,
+            "text": " I leave i"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 383.04,
+            "end": 385.76,
+            "text": " This will make it a little easier for you to understand"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 385.76,
+            "end": 387.04,
+            "text": " So see here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 387.04,
+            "end": 389.28000000000003,
+            "text": " For i in range 12"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 389.28000000000003,
+            "end": 391.36,
+            "text": " I will run it again"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 391.36,
+            "end": 392.64,
+            "text": " If i value is 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 392.64,
+            "end": 394.96000000000004,
+            "text": " Then you will see 5 multiplied by 0 is equal to 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 394.96000000000004,
+            "end": 396.64,
+            "text": " Then if i value is 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 396.64,
+            "end": 397.28000000000003,
+            "text": " Then it will be seen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 397.28000000000003,
+            "end": 398.0,
+            "text": " If i value is 2"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 398.0,
+            "end": 398.56,
+            "text": " Then it will be seen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 398.56,
+            "end": 399.12,
+            "text": " For 3 it is"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 399.12,
+            "end": 399.76,
+            "text": " For 4 it is 5"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 399.76,
+            "end": 401.12,
+            "text": " 6, 7, 8, 9"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 401.2,
+            "end": 402.56,
+            "text": " But as soon as it is 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 402.56,
+            "end": 404.0,
+            "text": " It is saying skip the iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 404.0,
+            "end": 404.56,
+            "text": " So what is happening"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 404.56,
+            "end": 405.76,
+            "text": " As soon as i value is 10"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 405.76,
+            "end": 406.88,
+            "text": " It will go into this loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 406.88,
+            "end": 408.08,
+            "text": " It will see"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 408.08,
+            "end": 409.12,
+            "text": " Skip the iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 409.12,
+            "end": 409.68,
+            "text": " I have written"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 409.68,
+            "end": 410.32,
+            "text": " Even if I do not write this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 410.32,
+            "end": 411.04,
+            "text": " There is no problem"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 411.04,
+            "end": 412.0,
+            "text": " This will be executed"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 412.0,
+            "end": 413.6,
+            "text": " Because it is on continue"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 413.6,
+            "end": 415.52,
+            "text": " Whatever is above the continue statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 415.52,
+            "end": 416.24,
+            "text": " Will be executed"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 416.24,
+            "end": 417.52,
+            "text": " As soon as it saw continue"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 417.52,
+            "end": 418.72,
+            "text": " It means"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 418.72,
+            "end": 420.48,
+            "text": " Now for this value"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 420.48,
+            "end": 422.0,
+            "text": " That is, for this particular iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 422.0,
+            "end": 424.16,
+            "text": " Nothing below it will be executed"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 424.16,
+            "end": 425.12,
+            "text": " Take the next value directly"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 425.12,
+            "end": 425.76,
+            "text": " What was the next value?"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 425.76,
+            "end": 426.64,
+            "text": " i is equal to 11"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 426.64,
+            "end": 427.76,
+            "text": " So it took the next value"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 427.76,
+            "end": 428.32,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 428.32,
+            "end": 429.44,
+            "text": " I hope you understood"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 429.92,
+            "end": 431.92,
+            "text": " Continuous skip of the iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 431.92,
+            "end": 432.48,
+            "text": " And"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 432.48,
+            "end": 433.52,
+            "text": " From break"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 433.52,
+            "end": 434.48,
+            "text": " Loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 434.48,
+            "end": 436.08,
+            "text": " It is completely break"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 436.08,
+            "end": 436.71999999999997,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 436.71999999999997,
+            "end": 438.48,
+            "text": " We say in programming"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 438.48,
+            "end": 440.48,
+            "text": " Breaking out of the loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 440.48,
+            "end": 442.48,
+            "text": " That is, we come out of the loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 442.48,
+            "end": 443.04,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 443.04,
+            "end": 444.72,
+            "text": " I hope this thing will be clear"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 444.72,
+            "end": 445.68,
+            "text": " To all of you"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 445.68,
+            "end": 446.56,
+            "text": " Now here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 446.56,
+            "end": 448.0,
+            "text": " I have given examples"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 448.0,
+            "end": 449.68,
+            "text": " And the third argument of range"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 449.68,
+            "end": 450.72,
+            "text": " That is also written here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 450.72,
+            "end": 451.2,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 451.2,
+            "end": 452.88,
+            "text": " So here you can see"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 452.88,
+            "end": 453.76,
+            "text": " This example"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 453.76,
+            "end": 454.72,
+            "text": " You will understand"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 454.72,
+            "end": 455.68,
+            "text": " Very well"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 455.68,
+            "end": 457.12,
+            "text": " So this was the break statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 457.12,
+            "end": 458.08,
+            "text": " Similarly"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 458.15999999999997,
+            "end": 459.35999999999996,
+            "text": " About the continue statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 459.35999999999996,
+            "end": 460.08,
+            "text": " This is also written"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 460.08,
+            "end": 460.8,
+            "text": " Continue statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 460.8,
+            "end": 462.24,
+            "text": " Skips the rest of the loop statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 462.24,
+            "end": 464.96,
+            "text": " And causes the next iteration to occur"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 464.96,
+            "end": 467.44,
+            "text": " Jump directly on the next iteration"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 467.44,
+            "end": 468.08,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 468.08,
+            "end": 469.59999999999997,
+            "text": " This is also a simple thing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 469.59999999999997,
+            "end": 471.36,
+            "text": " And as soon as you run it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 471.36,
+            "end": 472.96,
+            "text": " You will get to see this output"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 472.96,
+            "end": 474.56,
+            "text": " So this was the break statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 474.56,
+            "end": 476.47999999999996,
+            "text": " Now I am coming back to the same thing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 476.47999999999996,
+            "end": 478.24,
+            "text": " Which I told you in the last day"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 478.24,
+            "end": 479.84,
+            "text": " That is, in day 18"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 479.84,
+            "end": 482.4,
+            "text": " Emulate do while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 482.4,
+            "end": 483.68,
+            "text": " I am coming in that rappel"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 483.68,
+            "end": 484.71999999999997,
+            "text": " I am coming"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 484.71999999999997,
+            "end": 486.24,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 487.2,
+            "end": 488.24,
+            "text": " In that rappel"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 488.24,
+            "end": 489.84000000000003,
+            "text": " I asked you a question"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 489.84000000000003,
+            "end": 491.36,
+            "text": " And that was"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 491.36,
+            "end": 493.12,
+            "text": " Emulate do while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 493.12,
+            "end": 494.24,
+            "text": " That was in day 18"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 494.24,
+            "end": 495.52,
+            "text": " It was in day 18"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 495.52,
+            "end": 497.12,
+            "text": " Now what was in day 18"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 497.12,
+            "end": 498.72,
+            "text": " Emulate do while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 498.72,
+            "end": 500.16,
+            "text": " Now see how to emulate do while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 500.16,
+            "end": 501.52,
+            "text": " I told you do while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 501.52,
+            "end": 503.04,
+            "text": " That once the loop will run"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 503.04,
+            "end": 503.52,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 503.52,
+            "end": 504.56,
+            "text": " What happens in do while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 504.56,
+            "end": 505.44,
+            "text": " Once the loop will run"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 505.44,
+            "end": 508.0,
+            "text": " Irrespective of whether the condition is true or not"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 508.0,
+            "end": 509.52,
+            "text": " Whether the condition is true"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 509.52,
+            "end": 510.8,
+            "text": " Or false"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 510.8,
+            "end": 512.72,
+            "text": " Your loop will run"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 512.72,
+            "end": 513.28,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 513.28,
+            "end": 515.04,
+            "text": " And after that"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 515.04,
+            "end": 516.0,
+            "text": " What will happen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 516.32,
+            "end": 518.96,
+            "text": " That the next iteration will run"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 518.96,
+            "end": 520.64,
+            "text": " If the condition is true"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 520.64,
+            "end": 522.16,
+            "text": " Otherwise it will not work"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 522.16,
+            "end": 522.8,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 522.8,
+            "end": 524.4,
+            "text": " So how to do while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 524.4,
+            "end": 525.84,
+            "text": " We can emulate"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 525.84,
+            "end": 528.16,
+            "text": " By using an infinite while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 528.16,
+            "end": 528.8,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 528.8,
+            "end": 530.0,
+            "text": " So let's do this here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 530.0,
+            "end": 531.36,
+            "text": " So I will comment this out for now"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 531.36,
+            "end": 532.96,
+            "text": " I will not delete it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 532.96,
+            "end": 534.56,
+            "text": " Because I have to give code to you too"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 534.56,
+            "end": 536.0,
+            "text": " I will write while true"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 536.0,
+            "end": 536.96,
+            "text": " So if you write while true"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 536.96,
+            "end": 538.0,
+            "text": " Then it will be an infinite loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 538.0,
+            "end": 539.36,
+            "text": " We saw this in the last day"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 539.36,
+            "end": 540.96,
+            "text": " After writing while true"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 540.96,
+            "end": 542.32,
+            "text": " I will write here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 542.32,
+            "end": 543.52,
+            "text": " That if"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 543.52,
+            "end": 544.96,
+            "text": " Condition is false"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 544.96,
+            "end": 547.9200000000001,
+            "text": " Like let's say I want to put a condition here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 547.9200000000001,
+            "end": 550.72,
+            "text": " I percent 100"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 550.72,
+            "end": 552.48,
+            "text": " Is equal to equal to 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 552.48,
+            "end": 552.96,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 552.96,
+            "end": 553.6800000000001,
+            "text": " What is it doing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 553.6800000000001,
+            "end": 554.5600000000001,
+            "text": " It is checking that"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 554.5600000000001,
+            "end": 558.4000000000001,
+            "text": " If your I is divisible by 100"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 558.4000000000001,
+            "end": 559.2800000000001,
+            "text": " Then what will you do"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 559.2800000000001,
+            "end": 560.1600000000001,
+            "text": " You will break it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 560.1600000000001,
+            "end": 561.2800000000001,
+            "text": " Otherwise what will you do"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 561.2800000000001,
+            "end": 564.8000000000001,
+            "text": " Otherwise you will print the letter I here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 564.8000000000001,
+            "end": 565.44,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 565.44,
+            "end": 566.4000000000001,
+            "text": " Very simple thing"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 566.4000000000001,
+            "end": 567.6800000000001,
+            "text": " So what did I do here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 567.6800000000001,
+            "end": 570.0,
+            "text": " I wrote I percent and I"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 570.0,
+            "end": 571.2,
+            "text": " I will have to initialize it too"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 571.2,
+            "end": 572.88,
+            "text": " And I is equal to I plus 1 will also have to do"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 572.88,
+            "end": 573.76,
+            "text": " And here I will write"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 573.76,
+            "end": 575.52,
+            "text": " I is equal to I plus 1"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 575.52,
+            "end": 576.08,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 576.08,
+            "end": 577.28,
+            "text": " So I wrote here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 577.28,
+            "end": 580.96,
+            "text": " That if I percent 100 is equal to equal to 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 580.96,
+            "end": 581.68,
+            "text": " Then break"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 581.68,
+            "end": 582.8,
+            "text": " Now see if I run it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 582.8,
+            "end": 583.52,
+            "text": " What will happen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 583.52,
+            "end": 584.72,
+            "text": " The value of I is 0"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 584.72,
+            "end": 586.56,
+            "text": " It printed from 0 to 99"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 586.56,
+            "end": 587.2,
+            "text": " Why did it do it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 587.2,
+            "end": 590.16,
+            "text": " Because as soon as the value of I became 100"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 590.16,
+            "end": 591.2,
+            "text": " What happened"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 591.2,
+            "end": 592.0,
+            "text": " It broke"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 592.0,
+            "end": 592.56,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 592.56,
+            "end": 593.92,
+            "text": " So for the value of I"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 593.92,
+            "end": 595.12,
+            "text": " 100"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 595.12,
+            "end": 597.76,
+            "text": " It came out of the loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 597.76,
+            "end": 599.12,
+            "text": " That is, it became dual loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 599.12,
+            "end": 599.76,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 599.76,
+            "end": 601.6,
+            "text": " So first of all what will happen"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 601.6,
+            "end": 603.6,
+            "text": " That whatever the condition is"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 603.6,
+            "end": 604.88,
+            "text": " True or false"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 604.88,
+            "end": 605.6800000000001,
+            "text": " We don't care"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 605.6800000000001,
+            "end": 606.8000000000001,
+            "text": " This is our condition"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 606.8000000000001,
+            "end": 608.4,
+            "text": " Whether it is true or false"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 608.4,
+            "end": 609.9200000000001,
+            "text": " This loop will work"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 609.9200000000001,
+            "end": 610.96,
+            "text": " Then after that"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 610.96,
+            "end": 612.4,
+            "text": " Every time the condition will be checked"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 612.4,
+            "end": 614.88,
+            "text": " For 0, for 1, for 2, for 3, for 4"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 614.88,
+            "end": 617.0400000000001,
+            "text": " Finally when the value of I will be 99"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 617.0400000000001,
+            "end": 619.52,
+            "text": " Then here the value of I will be 100"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 619.52,
+            "end": 621.2,
+            "text": " And we will come out of the loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 621.2,
+            "end": 621.76,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 621.76,
+            "end": 623.12,
+            "text": " This question is asked"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 623.12,
+            "end": 624.48,
+            "text": " Emulate the dual loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 624.48,
+            "end": 626.0,
+            "text": " If you are getting confused"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 626.0,
+            "end": 627.0400000000001,
+            "text": " Then you see in the last video"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 627.0400000000001,
+            "end": 628.0,
+            "text": " I told you very clearly"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 628.0,
+            "end": 629.12,
+            "text": " What is dual loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 629.12,
+            "end": 630.1600000000001,
+            "text": " And read this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 630.1600000000001,
+            "end": 631.6,
+            "text": " Read this portion"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 631.6,
+            "end": 633.2,
+            "text": " You can do previous next from here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 633.2,
+            "end": 634.6400000000001,
+            "text": " And as always I tell you"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 634.6400000000001,
+            "end": 636.0,
+            "text": " If you want code"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 636.0,
+            "end": 637.9200000000001,
+            "text": " Then there is a button called fork repl"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 637.9200000000001,
+            "end": 638.96,
+            "text": " Click on it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 638.96,
+            "end": 641.2,
+            "text": " Many people get confused about this too"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 641.2,
+            "end": 644.5600000000001,
+            "text": " That how to remove the code of any repl"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 644.5600000000001,
+            "end": 645.76,
+            "text": " If you do fork repl"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 645.76,
+            "end": 647.6,
+            "text": " Then your own will be repl"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 647.6,
+            "end": 649.2,
+            "text": " Then you can do the work easily"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 649.2,
+            "end": 649.76,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 649.76,
+            "end": 651.2,
+            "text": " You will see the page like this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 651.2,
+            "end": 651.76,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 651.76,
+            "end": 654.0,
+            "text": " So I hope this thing is clear to everyone"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 654.0,
+            "end": 657.12,
+            "text": " Now let's read a little about dual loop here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 657.12,
+            "end": 658.4000000000001,
+            "text": " And then we will conclude the video"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 658.4000000000001,
+            "end": 660.32,
+            "text": " Dual loop is a loop in which a set of instructions"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 660.32,
+            "end": 661.6,
+            "text": " Will execute at least one"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 661.6,
+            "end": 662.96,
+            "text": " Irrespective of the condition"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 662.96,
+            "end": 664.96,
+            "text": " That at least once it will work"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 664.96,
+            "end": 666.72,
+            "text": " What happens is that it is written like this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 666.72,
+            "end": 670.64,
+            "text": " In languages like C++, Java and C"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 670.64,
+            "end": 672.32,
+            "text": " But you guys see here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 672.32,
+            "end": 673.84,
+            "text": " And then the repetition of loop's body"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 673.84,
+            "end": 675.76,
+            "text": " Will depend on the condition passed"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 675.76,
+            "end": 676.88,
+            "text": " At the end of the while loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 676.88,
+            "end": 677.84,
+            "text": " Which is here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 677.84,
+            "end": 678.4000000000001,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 678.4000000000001,
+            "end": 679.2800000000001,
+            "text": " If this condition is true"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 679.2800000000001,
+            "end": 680.32,
+            "text": " Then it will be executed again"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 680.32,
+            "end": 681.44,
+            "text": " Loop body is true"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 681.44,
+            "end": 682.32,
+            "text": " Will be true again"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 682.32,
+            "end": 683.36,
+            "text": " This loop will continue like this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 683.36,
+            "end": 684.48,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 684.48,
+            "end": 685.9200000000001,
+            "text": " How to emulate it in python"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 685.9200000000001,
+            "end": 688.08,
+            "text": " I told you that do something like this"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 688.08,
+            "end": 689.2,
+            "text": " Put a condition here"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 689.2,
+            "end": 691.44,
+            "text": " If your condition is not satisfying"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 691.44,
+            "end": 692.48,
+            "text": " Then break out of the loop"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 692.5600000000001,
+            "end": 693.12,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 693.12,
+            "end": 695.2,
+            "text": " So we will use the break statement"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 695.2,
+            "end": 697.2,
+            "text": " So here is an example"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 697.2,
+            "end": 699.2,
+            "text": " Everyone run it and see"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 699.2,
+            "end": 701.28,
+            "text": " I want you to come back to day 18"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 701.28,
+            "end": 701.9200000000001,
+            "text": " Rapple"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 701.9200000000001,
+            "end": 703.04,
+            "text": " And see it"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 703.04,
+            "end": 703.52,
+            "text": " Okay"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 703.52,
+            "end": 705.52,
+            "text": " That's all for now guys"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 705.52,
+            "end": 706.88,
+            "text": " If you have not accessed the playlist"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 706.88,
+            "end": 707.9200000000001,
+            "text": " Then access it now"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 707.9200000000001,
+            "end": 709.44,
+            "text": " Or click and click and save"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 709.44,
+            "end": 710.4,
+            "text": " That's all for now guys"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 710.4,
+            "end": 711.6800000000001,
+            "text": " Thank you so much guys for watching this video"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 711.6800000000001,
+            "end": 713.12,
+            "text": " You have to watch this video in 1x"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 713.12,
+            "end": 715.52,
+            "text": " And I will see you next time"
+        },
+        {
+            "number": "19",
+            "title": "break_and_continue_in_Python___Python_Tutorial_-_Day_#19(360p)",
+            "start": 715.52,
+            "end": 733.84,
+            "text": " Outro"
+        }
+    ],
+    "text": " I'm enjoying this 100 days of code python series In today's video, I'll tell you When and why do we use break and continue statements in python Whenever we use any loop We sometimes want this loop to end here and exit In this case, we use break Sometimes we want to skip a particular iteration of a loop Then we use continue But it won't be understood so well So let's go to the computer screen and let's get started So guys, as I told you in the last video That I will tell you about break and continue See loops work iteration by iteration You will see one iteration being executed first Then the next iteration will come Then the next iteration will come Sometimes you want to exit a loop on a particular iteration And sometimes you want to skip a loop on a particular iteration Just for that iteration Skip the code of the loop body And continue from the next iteration So this is how we do it through break and continue statements Let's see how it works So first of all, I will open my main.py file So you know what is the best thing about rapnet I can take this console here It has such a smooth navigation I will close it And all the things are open side by side It's really good Now you guys see here Break statement enables a program to skip over a part of the code The break statement terminates the very loop it lies within Which means it breaks any loop Now see, let's say I wrote for i in range 12 And I write print i here And I am writing print i Or let's say I am writing print 5 multiplied by i So I will write 5 multiplied by And I will write i And in fact I will do something like this i and then I will write is equal to And basically you know what I am doing I am trying to generate a 5 tree table And I will write 5 multiplied by i plus 1 In fact let's do i plus 1 Otherwise it will start from 0 Or if you want to take the multiplication table from 0 Then you can take it It's not a big deal Now see I have printed the multiplication table here In fact I should have removed this space And you can do i plus 1 Otherwise it stays in the heart It doesn't look good Now let's say I want For some reason i is equal to For 1 It should work for 2 But it should break after 10 Otherwise I just want to see it up to here So I can put a condition here If i is equal to 10 Then what should you do Break it Now you know what this break statement will do Break statement will say I am telling in a very basic language Break statement will say Leave this loop and go What will it say Everyone write in the comment below Break statement will say Leave this loop and go Leave this loop and go And here I will print I will write here Leave the loop and go Okay I wrote very basic Hindi But you must be understanding Okay Leave the loop and go Okay And here i is equal to Break at 10 Okay But we executed i is equal to 10 For 10 it was into 11 But if I put the same thing up Here So what will happen That this thing will be executed for i is equal to 0 It will be executed for i is equal to 1 It will be executed for i is equal to 2 It will be executed for i is equal to 3 What will be written for 3 5 into 4 is equal to 5 into 4 which is 20 20 Now I made a mistake here Table is coming wrong Because I did not use brackets properly So what is it doing First it is multiplying 5 with i And after that it is adding 1 Which is wrong Now it will be fine 5 Oops I made a mistake again I put brackets wrong What am I doing What happened to me today Okay Now it is fine Now the table will be fine I know the table of 5 Trust me I know Okay 5 into i is equal to 5 10 15 All this came up to 10 Then it left the loop I wrote this Okay So what is happening As soon as i is equal to 10 See when i is equal to 9 Then this thing will be printed Do you believe this or not Because when i is equal to 9 Then 5 into 10 will be displayed here Or not Now as soon as the value of i Becomes 10 here It will get a break statement Break means leave the loop and go Leave the loop and go And it will leave the loop So this happened This was the break statement Can I use this with while loop Absolutely I can Same thing will happen It will leave the loop and go But What will happen in continue Leave the iteration and go Now you understand one thing Whatever I am going to say It will tell you the break and continue statement Break means leave the loop and go And continue means Leave the iteration and go Now leave the loop and go And leave the iteration and go There is a difference What is the difference Let's see Now if I remove it here Okay And write continue here Okay And here I will write In fact I The thing I wrote This Yeah okay Ctrl Y Ctrl Y okay Now I will do one thing I will write continue here And here I will write in English I will become a little professional here Skip the iteration Okay Now what will happen As soon as i value will be 10 This iteration will be skipped Because it is a continue statement here Continue means Whatever has been executed so far It should be done Nothing below it will be executed For i is equal to 10 Okay And it will go back to the next value So see what happened here As soon as i is equal to Here it was 0 I do one thing I will revert it again I will remove i plus 1 I leave i This will make it a little easier for you to understand So see here For i in range 12 I will run it again If i value is 0 Then you will see 5 multiplied by 0 is equal to 0 Then if i value is 1 Then it will be seen If i value is 2 Then it will be seen For 3 it is For 4 it is 5 6, 7, 8, 9 But as soon as it is 10 It is saying skip the iteration So what is happening As soon as i value is 10 It will go into this loop It will see Skip the iteration I have written Even if I do not write this There is no problem This will be executed Because it is on continue Whatever is above the continue statement Will be executed As soon as it saw continue It means Now for this value That is, for this particular iteration Nothing below it will be executed Take the next value directly What was the next value? i is equal to 11 So it took the next value Okay I hope you understood Continuous skip of the iteration And From break Loop It is completely break Okay We say in programming Breaking out of the loop That is, we come out of the loop Okay I hope this thing will be clear To all of you Now here I have given examples And the third argument of range That is also written here Okay So here you can see This example You will understand Very well So this was the break statement Similarly About the continue statement This is also written Continue statement Skips the rest of the loop statement And causes the next iteration to occur Jump directly on the next iteration Okay This is also a simple thing And as soon as you run it You will get to see this output So this was the break statement Now I am coming back to the same thing Which I told you in the last day That is, in day 18 Emulate do while loop I am coming in that rappel I am coming Okay In that rappel I asked you a question And that was Emulate do while loop That was in day 18 It was in day 18 Now what was in day 18 Emulate do while loop Now see how to emulate do while loop I told you do while loop That once the loop will run Okay What happens in do while loop Once the loop will run Irrespective of whether the condition is true or not Whether the condition is true Or false Your loop will run Okay And after that What will happen That the next iteration will run If the condition is true Otherwise it will not work Okay So how to do while loop We can emulate By using an infinite while loop Okay So let's do this here So I will comment this out for now I will not delete it Because I have to give code to you too I will write while true So if you write while true Then it will be an infinite loop We saw this in the last day After writing while true I will write here That if Condition is false Like let's say I want to put a condition here I percent 100 Is equal to equal to 0 Okay What is it doing It is checking that If your I is divisible by 100 Then what will you do You will break it Otherwise what will you do Otherwise you will print the letter I here Okay Very simple thing So what did I do here I wrote I percent and I I will have to initialize it too And I is equal to I plus 1 will also have to do And here I will write I is equal to I plus 1 Okay So I wrote here That if I percent 100 is equal to equal to 0 Then break Now see if I run it What will happen The value of I is 0 It printed from 0 to 99 Why did it do it Because as soon as the value of I became 100 What happened It broke Okay So for the value of I 100 It came out of the loop That is, it became dual loop Okay So first of all what will happen That whatever the condition is True or false We don't care This is our condition Whether it is true or false This loop will work Then after that Every time the condition will be checked For 0, for 1, for 2, for 3, for 4 Finally when the value of I will be 99 Then here the value of I will be 100 And we will come out of the loop Okay This question is asked Emulate the dual loop If you are getting confused Then you see in the last video I told you very clearly What is dual loop And read this Read this portion You can do previous next from here And as always I tell you If you want code Then there is a button called fork repl Click on it Many people get confused about this too That how to remove the code of any repl If you do fork repl Then your own will be repl Then you can do the work easily Okay You will see the page like this Okay So I hope this thing is clear to everyone Now let's read a little about dual loop here And then we will conclude the video Dual loop is a loop in which a set of instructions Will execute at least one Irrespective of the condition That at least once it will work What happens is that it is written like this In languages like C++, Java and C But you guys see here And then the repetition of loop's body Will depend on the condition passed At the end of the while loop Which is here Okay If this condition is true Then it will be executed again Loop body is true Will be true again This loop will continue like this Okay How to emulate it in python I told you that do something like this Put a condition here If your condition is not satisfying Then break out of the loop Okay So we will use the break statement So here is an example Everyone run it and see I want you to come back to day 18 Rapple And see it Okay That's all for now guys If you have not accessed the playlist Then access it now Or click and click and save That's all for now guys Thank you so much guys for watching this video You have to watch this video in 1x And I will see you next time Outro"
+}

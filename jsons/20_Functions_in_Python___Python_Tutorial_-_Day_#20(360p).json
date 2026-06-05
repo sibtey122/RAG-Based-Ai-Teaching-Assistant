@@ -1,0 +1,3183 @@
+{
+    "chunks": [
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 0.0,
+            "end": 2.2800000000000002,
+            "text": " In today's video, we will talk about functions."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 2.2800000000000002,
+            "end": 3.36,
+            "text": " What are functions?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 3.36,
+            "end": 4.96,
+            "text": " Sometimes we want to use our code,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 4.96,
+            "end": 7.8,
+            "text": " the logic of the code, multiple times."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 7.8,
+            "end": 11.88,
+            "text": " Let's say we want to print from 1 to 15 times in our program."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 11.88,
+            "end": 15.0,
+            "text": " And let's say the code to do this is of 10 lines."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 15.0,
+            "end": 18.28,
+            "text": " So we don't want to repeat these 10 lines in our program."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 18.28,
+            "end": 19.240000000000002,
+            "text": " There are two reasons for this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 19.240000000000002,
+            "end": 20.84,
+            "text": " If we repeat these lines,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 20.84,
+            "end": 22.96,
+            "text": " so let's say I want to change the code in these lines,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 22.96,
+            "end": 26.92,
+            "text": " then I will have to repeat it where the 15 places where this program is being used."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 26.92,
+            "end": 29.84,
+            "text": " I have to repeat these lines where they are being used."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 29.84,
+            "end": 32.92,
+            "text": " I will have to make a mistake if I want to correct it in my program."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 32.92,
+            "end": 35.48,
+            "text": " Along with that, it will be very hectic for me."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 35.48,
+            "end": 37.32,
+            "text": " My number of lines will increase."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 37.32,
+            "end": 41.36,
+            "text": " If I separate this particular logic from my main program"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 41.36,
+            "end": 44.44,
+            "text": " and make it a separate entity,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 44.44,
+            "end": 46.72,
+            "text": " then it will be easy for me to update it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 46.72,
+            "end": 49.2,
+            "text": " And I will be able to use it 10 times"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 49.2,
+            "end": 51.36,
+            "text": " without increasing my number of lines."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 51.36,
+            "end": 52.56,
+            "text": " So how will I do this?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 52.56,
+            "end": 54.6,
+            "text": " I will do it with the help of functions."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 54.6,
+            "end": 57.6,
+            "text": " That is, I will separate the logic and make it a function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 57.6,
+            "end": 59.400000000000006,
+            "text": " I will say, there is a function to add."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 59.4,
+            "end": 60.839999999999996,
+            "text": " There is a function to get the average."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 60.839999999999996,
+            "end": 62.8,
+            "text": " There is a function to get the geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 62.8,
+            "end": 64.88,
+            "text": " Sometimes the logic of functions is very complicated."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 64.88,
+            "end": 68.2,
+            "text": " For example, it can be a function to get the multiplication table of a given number."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 68.2,
+            "end": 70.4,
+            "text": " It can be a function to add 10 numbers."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 70.4,
+            "end": 72.16,
+            "text": " It can be a function to get the average."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 72.16,
+            "end": 74.4,
+            "text": " It can be a function to get the mean, median, and mode."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 74.4,
+            "end": 76.96,
+            "text": " So we will separate the logic and then just refer that"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 76.96,
+            "end": 78.12,
+            "text": " we will get the mean of these numbers."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 78.12,
+            "end": 80.84,
+            "text": " And we will not see this entity much."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 80.84,
+            "end": 84.0,
+            "text": " We will make a function once and then use that function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 84.0,
+            "end": 87.0,
+            "text": " Whatever I said, you may not have understood it so well."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 87.0,
+            "end": 90.0,
+            "text": " No problems, we are running on the computer screen right now."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 90.0,
+            "end": 92.56,
+            "text": " And I will understand this concept and then I will tell you."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 92.56,
+            "end": 93.8,
+            "text": " Let's get started."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 93.8,
+            "end": 103.2,
+            "text": " 🎵Music🎵"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 103.2,
+            "end": 105.96000000000001,
+            "text": " So function is basically a way of writing code."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 105.96000000000001,
+            "end": 108.76,
+            "text": " Assume that you are using a block of code"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 108.76,
+            "end": 112.2,
+            "text": " in your program 10 or 50 times."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 112.2,
+            "end": 114.12,
+            "text": " So will you copy and paste it again and again?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 114.12,
+            "end": 119.32000000000001,
+            "text": " Assuming that the block of code is of 50 lines, 100 lines, 60, 70 lines."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 119.32000000000001,
+            "end": 122.32000000000001,
+            "text": " You will definitely not copy and paste it again and again."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 122.32000000000001,
+            "end": 126.32000000000001,
+            "text": " You will wrap it in a function so that you can reuse it again and again."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 126.32000000000001,
+            "end": 129.32,
+            "text": " So I will show you first how the function is made."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 129.32,
+            "end": 131.32,
+            "text": " And after that we will talk about things."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 131.32,
+            "end": 133.32,
+            "text": " Now here, what will I do?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 133.32,
+            "end": 136.32,
+            "text": " I will open a new file."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 136.32,
+            "end": 138.72,
+            "text": " Main.py"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 138.72,
+            "end": 140.72,
+            "text": " And I will take this console here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 140.72,
+            "end": 141.72,
+            "text": " Yes, it looks good."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 141.72,
+            "end": 143.92000000000002,
+            "text": " Things are arranged perfectly here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 144.11999999999998,
+            "end": 148.11999999999998,
+            "text": " Now see, function is a block of code that performs a specific task whenever it is called."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 148.11999999999998,
+            "end": 150.32,
+            "text": " Now I will tell you in a very basic language."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 150.32,
+            "end": 152.32,
+            "text": " First, let's see what I have written."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 152.32,
+            "end": 154.32,
+            "text": " I will write def here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 154.32,
+            "end": 155.32,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 155.32,
+            "end": 158.32,
+            "text": " Or leave def too, I will start very simple."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 158.32,
+            "end": 161.32,
+            "text": " Assume I have a program that"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 161.32,
+            "end": 163.32,
+            "text": " generates geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 163.32,
+            "end": 165.32,
+            "text": " G mean is equal to"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 165.32,
+            "end": 167.32,
+            "text": " I take two numbers."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 167.32,
+            "end": 169.32,
+            "text": " First of all, a is equal to 9"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 169.32,
+            "end": 171.32,
+            "text": " and b is equal to 8."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 171.32,
+            "end": 172.32,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 172.72,
+            "end": 174.72,
+            "text": " What is geometric mean?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 174.72,
+            "end": 176.72,
+            "text": " a b divided by a plus b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 176.72,
+            "end": 178.72,
+            "text": " Okay? So I will do 9."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 178.72,
+            "end": 181.72,
+            "text": " Or I will write a multiplied by b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 181.72,
+            "end": 183.72,
+            "text": " And I will write divided by a plus b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 183.72,
+            "end": 185.72,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 185.72,
+            "end": 187.72,
+            "text": " I will put this in brackets."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 187.72,
+            "end": 189.72,
+            "text": " So that"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 189.72,
+            "end": 191.72,
+            "text": " our geometric mean is correct."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 191.72,
+            "end": 193.72,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 193.72,
+            "end": 195.72,
+            "text": " And then I will print geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 195.72,
+            "end": 197.72,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 197.72,
+            "end": 199.72,
+            "text": " I will run it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 199.72,
+            "end": 201.72,
+            "text": " Calculation will be done and output will be obtained."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 202.12,
+            "end": 204.12,
+            "text": " We all know that."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 204.12,
+            "end": 206.12,
+            "text": " I know you know that."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 206.12,
+            "end": 208.12,
+            "text": " But I don't want to tell you this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 208.12,
+            "end": 210.12,
+            "text": " Now assume that"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 210.12,
+            "end": 212.12,
+            "text": " I take two more numbers."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 212.12,
+            "end": 214.12,
+            "text": " C and D."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 214.12,
+            "end": 216.12,
+            "text": " Assume C is equal to 8"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 216.12,
+            "end": 218.12,
+            "text": " and D is equal to 7."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 218.12,
+            "end": 220.12,
+            "text": " And assume I want to get"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 220.12,
+            "end": 222.12,
+            "text": " their G mean again."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 222.12,
+            "end": 224.12,
+            "text": " So I have to write it again"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 224.12,
+            "end": 226.12,
+            "text": " like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 226.12,
+            "end": 228.12,
+            "text": " C multiplied by D"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 228.12,
+            "end": 230.12,
+            "text": " divided by C plus D."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 230.52,
+            "end": 232.52,
+            "text": " I can override the variable."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 232.52,
+            "end": 234.52,
+            "text": " But let's keep it simple."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 234.52,
+            "end": 236.52,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 236.52,
+            "end": 238.52,
+            "text": " a b divided by a plus b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 238.52,
+            "end": 240.52,
+            "text": " C D divided by C plus D."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 240.52,
+            "end": 242.52,
+            "text": " This is showing 9 and 8 geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 242.52,
+            "end": 244.52,
+            "text": " And this is 8 and 7 geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 244.52,
+            "end": 246.52,
+            "text": " So far so good."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 246.52,
+            "end": 248.52,
+            "text": " Everything is going according to plan."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 248.52,
+            "end": 250.52,
+            "text": " Now this is also a one line function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 250.52,
+            "end": 252.52,
+            "text": " This code to get geometric mean"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 252.52,
+            "end": 254.52,
+            "text": " is of one line."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 254.52,
+            "end": 256.52,
+            "text": " If it was of 10 lines, then?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 256.52,
+            "end": 258.52,
+            "text": " Assume it was a complex code."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 258.91999999999996,
+            "end": 260.91999999999996,
+            "text": " This would have been a 10 line code."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 260.91999999999996,
+            "end": 262.91999999999996,
+            "text": " So I would have to write 10 lines here"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 262.91999999999996,
+            "end": 264.91999999999996,
+            "text": " and 10 lines here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 264.91999999999996,
+            "end": 266.91999999999996,
+            "text": " And my code would have been of 20 lines."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 266.91999999999996,
+            "end": 268.91999999999996,
+            "text": " So what I will do is"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 268.91999999999996,
+            "end": 270.91999999999996,
+            "text": " I will put this geometric mean"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 270.91999999999996,
+            "end": 272.91999999999996,
+            "text": " in a function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 272.91999999999996,
+            "end": 274.91999999999996,
+            "text": " I will say def"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 274.91999999999996,
+            "end": 276.91999999999996,
+            "text": " and write G mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 276.91999999999996,
+            "end": 278.91999999999996,
+            "text": " Or calculate"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 278.91999999999996,
+            "end": 280.91999999999996,
+            "text": " G mean"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 280.91999999999996,
+            "end": 282.91999999999996,
+            "text": " and a and b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 282.91999999999996,
+            "end": 284.91999999999996,
+            "text": " And what I will do in this?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 284.91999999999996,
+            "end": 286.91999999999996,
+            "text": " I will write"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 287.32,
+            "end": 289.32,
+            "text": " mean is equal to"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 289.32,
+            "end": 291.32,
+            "text": " and here I will write"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 291.32,
+            "end": 293.32,
+            "text": " the logic like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 293.32,
+            "end": 295.32,
+            "text": " And I will write print mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 295.32,
+            "end": 297.32,
+            "text": " So"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 297.32,
+            "end": 299.32,
+            "text": " what I have written after def keyword"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 299.32,
+            "end": 301.32,
+            "text": " is the name of this function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 301.32,
+            "end": 303.32,
+            "text": " a and b are arguments"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 303.32,
+            "end": 305.32,
+            "text": " which this function is accepting."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 305.32,
+            "end": 307.32,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 307.32,
+            "end": 309.32,
+            "text": " No arguments can be accepted by this function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 309.32,
+            "end": 311.32,
+            "text": " It is not necessary that every function will accept arguments."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 311.32,
+            "end": 313.32,
+            "text": " But it is accepting."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 313.32,
+            "end": 315.32,
+            "text": " I can get a and b and it will give me this thing."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 315.71999999999997,
+            "end": 317.71999999999997,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 317.71999999999997,
+            "end": 319.71999999999997,
+            "text": " So instead of doing this"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 319.71999999999997,
+            "end": 321.71999999999997,
+            "text": " now I can simply say"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 321.71999999999997,
+            "end": 323.71999999999997,
+            "text": " calculate G mean a, b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 323.71999999999997,
+            "end": 325.71999999999997,
+            "text": " And instead of doing this"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 325.71999999999997,
+            "end": 327.71999999999997,
+            "text": " I will comment this out"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 327.71999999999997,
+            "end": 329.71999999999997,
+            "text": " for you guys."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 329.71999999999997,
+            "end": 331.71999999999997,
+            "text": " I can do something like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 331.71999999999997,
+            "end": 333.71999999999997,
+            "text": " And just so that you guys have the code"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 333.71999999999997,
+            "end": 335.71999999999997,
+            "text": " I will do this"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 335.71999999999997,
+            "end": 337.71999999999997,
+            "text": " which I wrote earlier."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 337.71999999999997,
+            "end": 339.71999999999997,
+            "text": " I will restore this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 339.71999999999997,
+            "end": 341.71999999999997,
+            "text": " a here b"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 341.71999999999997,
+            "end": 343.71999999999997,
+            "text": " here a here b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 344.12,
+            "end": 346.12,
+            "text": " So now if I run this"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 346.12,
+            "end": 348.12,
+            "text": " then the geometric mean of 9 and 8"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 348.12,
+            "end": 350.12,
+            "text": " will be printed."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 350.12,
+            "end": 352.12,
+            "text": " And then the geometric mean of 8 and 7"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 352.12,
+            "end": 354.12,
+            "text": " will be printed."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 354.12,
+            "end": 356.12,
+            "text": " And our results will be the same."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 356.12,
+            "end": 358.12,
+            "text": " You guys understood this story."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 358.12,
+            "end": 360.12,
+            "text": " So this way we can separate our logic."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 360.12,
+            "end": 362.12,
+            "text": " I can write another function"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 362.12,
+            "end": 364.12,
+            "text": " in this program which will tell"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 364.12,
+            "end": 366.12,
+            "text": " which number is greater than two."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 366.12,
+            "end": 368.12,
+            "text": " Now suppose instead of calculating"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 368.12,
+            "end": 370.12,
+            "text": " geometric mean, what I have to do"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 370.12,
+            "end": 372.12,
+            "text": " is to find out"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 372.52,
+            "end": 374.52,
+            "text": " which number is greater than two."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 374.52,
+            "end": 376.52,
+            "text": " So I will simply write"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 376.52,
+            "end": 378.52,
+            "text": " if a is greater than b"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 378.52,
+            "end": 380.52,
+            "text": " print"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 380.52,
+            "end": 382.52,
+            "text": " first is greater"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 382.52,
+            "end": 384.52,
+            "text": " first number is greater."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 384.52,
+            "end": 386.52,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 386.52,
+            "end": 388.52,
+            "text": " And then I will write else"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 388.52,
+            "end": 390.52,
+            "text": " and print second number is greater."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 390.52,
+            "end": 392.52,
+            "text": " Okay? I will do this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 392.52,
+            "end": 394.52,
+            "text": " Otherwise I will print second number is greater."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 394.52,
+            "end": 396.52,
+            "text": " And this is a very simple thing"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 396.52,
+            "end": 398.52,
+            "text": " which you guys"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 398.52,
+            "end": 400.52,
+            "text": " have to do many times."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 400.91999999999996,
+            "end": 402.91999999999996,
+            "text": " And"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 402.91999999999996,
+            "end": 404.91999999999996,
+            "text": " here you can do"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 404.91999999999996,
+            "end": 406.91999999999996,
+            "text": " number is greater"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 406.91999999999996,
+            "end": 408.91999999999996,
+            "text": " and equal."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 408.91999999999996,
+            "end": 410.91999999999996,
+            "text": " Otherwise comments will come"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 410.91999999999996,
+            "end": 412.91999999999996,
+            "text": " and people will say that this case is not handled."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 412.91999999999996,
+            "end": 414.91999999999996,
+            "text": " Okay, I have done it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 414.91999999999996,
+            "end": 416.91999999999996,
+            "text": " So here I have also done calculate mean a."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 416.91999999999996,
+            "end": 418.91999999999996,
+            "text": " I will take this up."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 418.91999999999996,
+            "end": 420.91999999999996,
+            "text": " I have to find out which is greater than two."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 420.91999999999996,
+            "end": 422.91999999999996,
+            "text": " And then I have to print"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 422.91999999999996,
+            "end": 424.91999999999996,
+            "text": " its geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 424.91999999999996,
+            "end": 426.91999999999996,
+            "text": " I have to do the same with c and d."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 426.91999999999996,
+            "end": 428.91999999999996,
+            "text": " If c is greater than d,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 429.32,
+            "end": 431.32,
+            "text": " then this is greater."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 431.32,
+            "end": 433.32,
+            "text": " Now you see what will happen here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 433.32,
+            "end": 435.32,
+            "text": " As soon as I run this code,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 435.32,
+            "end": 437.32,
+            "text": " you see here"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 437.32,
+            "end": 439.32,
+            "text": " I got first number is greater"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 439.32,
+            "end": 441.32,
+            "text": " then geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 441.32,
+            "end": 443.32,
+            "text": " If the second number was greater,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 443.32,
+            "end": 445.32,
+            "text": " then I would have got"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 445.32,
+            "end": 447.32,
+            "text": " second number is greater"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 447.32,
+            "end": 449.32,
+            "text": " along with geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 449.32,
+            "end": 451.32,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 451.32,
+            "end": 453.32,
+            "text": " So far so good. Are you enjoying?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 453.32,
+            "end": 455.32,
+            "text": " Okay, good."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 455.32,
+            "end": 457.32,
+            "text": " Now see what will happen here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 457.71999999999997,
+            "end": 459.71999999999997,
+            "text": " I want to do the same thing for many numbers."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 459.71999999999997,
+            "end": 461.71999999999997,
+            "text": " So I have to repeat this code again and again."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 461.71999999999997,
+            "end": 463.71999999999997,
+            "text": " Which is not ideal."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 463.71999999999997,
+            "end": 465.71999999999997,
+            "text": " So I will write a function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 465.71999999999997,
+            "end": 467.71999999999997,
+            "text": " Def"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 467.71999999999997,
+            "end": 469.71999999999997,
+            "text": " First of all, let's write a function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 469.71999999999997,
+            "end": 471.71999999999997,
+            "text": " It tells python that we are going to write a function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 471.71999999999997,
+            "end": 473.71999999999997,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 473.71999999999997,
+            "end": 475.71999999999997,
+            "text": " Then I will write"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 475.71999999999997,
+            "end": 477.71999999999997,
+            "text": " is greater a, b."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 477.71999999999997,
+            "end": 479.71999999999997,
+            "text": " Okay? A and b"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 479.71999999999997,
+            "end": 481.71999999999997,
+            "text": " are arguments of variable sense function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 481.71999999999997,
+            "end": 483.71999999999997,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 483.71999999999997,
+            "end": 485.71999999999997,
+            "text": " I will paste the same code here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 486.12,
+            "end": 488.12,
+            "text": " In fact, I will cut from here"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 488.12,
+            "end": 490.12,
+            "text": " or paste and call this function here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 492.12,
+            "end": 494.12,
+            "text": " Now the rules of indentation"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 494.12,
+            "end": 496.12,
+            "text": " will have to be followed."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 496.12,
+            "end": 498.12,
+            "text": " If I am inside this function, then I have to put everything in the tab."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 498.12,
+            "end": 500.12,
+            "text": " That is, this is inside this function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 500.12,
+            "end": 502.12,
+            "text": " Because I have given space here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 502.12,
+            "end": 504.12,
+            "text": " Okay?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 504.12,
+            "end": 506.12,
+            "text": " Do you understand this? This is indentation."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 506.12,
+            "end": 508.12,
+            "text": " We have seen it before."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 508.12,
+            "end": 510.12,
+            "text": " Now if I want something to come inside this if condition,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 510.12,
+            "end": 512.12,
+            "text": " if it comes inside this if statement,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 512.12,
+            "end": 514.12,
+            "text": " then I have to give one more level of indent"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 514.52,
+            "end": 516.52,
+            "text": " by pressing tab."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 516.52,
+            "end": 518.52,
+            "text": " I have given that too."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 518.52,
+            "end": 520.52,
+            "text": " And this is inside else."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 520.52,
+            "end": 522.52,
+            "text": " So I have put one more indent."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 522.52,
+            "end": 524.52,
+            "text": " And you see here,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 524.52,
+            "end": 526.52,
+            "text": " I can do the same thing here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 526.52,
+            "end": 528.52,
+            "text": " Instead of writing such a big name,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 528.52,
+            "end": 530.52,
+            "text": " I can do is greater c, d."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 530.52,
+            "end": 532.52,
+            "text": " There is no need to write so big."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 532.52,
+            "end": 534.52,
+            "text": " I have written its short form."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 534.52,
+            "end": 536.52,
+            "text": " So basically you will say that it is short form."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 536.52,
+            "end": 538.52,
+            "text": " That is, you say that"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 538.52,
+            "end": 540.52,
+            "text": " suppose two friends are very good friends."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 540.52,
+            "end": 542.52,
+            "text": " And at lunch time"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 542.92,
+            "end": 544.92,
+            "text": " I have to tell my friend that"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 544.92,
+            "end": 546.92,
+            "text": " I will eat at home."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 546.92,
+            "end": 548.92,
+            "text": " You go alone in the canteen."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 548.92,
+            "end": 550.92,
+            "text": " Now the two friends"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 550.92,
+            "end": 552.92,
+            "text": " talk about this again and again."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 552.92,
+            "end": 554.92,
+            "text": " On a daily basis."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 554.92,
+            "end": 556.92,
+            "text": " And these two friends decided"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 556.92,
+            "end": 558.92,
+            "text": " that we say such a big statement again and again."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 558.92,
+            "end": 560.92,
+            "text": " That I will eat at home."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 560.92,
+            "end": 562.92,
+            "text": " You go to the canteen and eat."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 562.92,
+            "end": 564.92,
+            "text": " Let's make a code word for this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 564.92,
+            "end": 566.92,
+            "text": " And you know what that code word is?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 566.92,
+            "end": 568.92,
+            "text": " Binod."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 568.92,
+            "end": 570.92,
+            "text": " So he said that I will say binod."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 571.3199999999999,
+            "end": 573.3199999999999,
+            "text": " So you understand that I will eat at home."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 573.3199999999999,
+            "end": 575.3199999999999,
+            "text": " And you can go to the canteen and eat alone."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 575.3199999999999,
+            "end": 577.3199999999999,
+            "text": " So instead of saying such a big thing"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 577.3199999999999,
+            "end": 579.3199999999999,
+            "text": " that I have to eat at home."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 579.3199999999999,
+            "end": 581.3199999999999,
+            "text": " You can go to the canteen and eat."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 581.3199999999999,
+            "end": 583.3199999999999,
+            "text": " The first friend"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 583.3199999999999,
+            "end": 585.3199999999999,
+            "text": " will tell the second friend"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 585.3199999999999,
+            "end": 587.3199999999999,
+            "text": " binod."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 587.3199999999999,
+            "end": 589.3199999999999,
+            "text": " He will understand that he will eat at home."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 589.3199999999999,
+            "end": 591.3199999999999,
+            "text": " I should go to the canteen and eat."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 591.3199999999999,
+            "end": 593.3199999999999,
+            "text": " So understand this function"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 593.3199999999999,
+            "end": 595.3199999999999,
+            "text": " as it is."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 595.3199999999999,
+            "end": 597.3199999999999,
+            "text": " Instead of doing the entire thing,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 597.3199999999999,
+            "end": 599.3199999999999,
+            "text": " what are we doing?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 599.72,
+            "end": 601.72,
+            "text": " Let's make a code word for it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 601.72,
+            "end": 603.72,
+            "text": " And define what this code word is."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 603.72,
+            "end": 605.72,
+            "text": " This is called function definition."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 605.72,
+            "end": 607.72,
+            "text": " This is a code word."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 607.72,
+            "end": 609.72,
+            "text": " Now wherever I write this greater,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 609.72,
+            "end": 611.72,
+            "text": " it means that"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 611.72,
+            "end": 613.72,
+            "text": " for a and b, this thing has to be written."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 613.72,
+            "end": 615.72,
+            "text": " Now look here, I have done the same thing"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 615.72,
+            "end": 617.72,
+            "text": " for c and d."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 617.72,
+            "end": 619.72,
+            "text": " So it will replace c and d and come here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 619.72,
+            "end": 621.72,
+            "text": " So this is our function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 621.72,
+            "end": 623.72,
+            "text": " I hope you understood"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 623.72,
+            "end": 625.72,
+            "text": " what this thing is."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 625.72,
+            "end": 627.72,
+            "text": " Now come here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 628.12,
+            "end": 630.12,
+            "text": " Now I will tell you one more thing."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 630.12,
+            "end": 632.12,
+            "text": " Suppose I am planning"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 632.12,
+            "end": 634.12,
+            "text": " to make a big program."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 634.12,
+            "end": 636.12,
+            "text": " Suppose I am thinking that the way I made this greater,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 636.12,
+            "end": 638.12,
+            "text": " I can also make this lesser."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 638.12,
+            "end": 640.12,
+            "text": " I will write here"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 640.12,
+            "end": 642.12,
+            "text": " def is lesser"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 642.12,
+            "end": 644.12,
+            "text": " and that a, b"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 644.12,
+            "end": 646.12,
+            "text": " will work like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 646.12,
+            "end": 648.12,
+            "text": " But I will write the body of this function later."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 648.12,
+            "end": 650.12,
+            "text": " Suppose I am thinking as a programmer"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 650.12,
+            "end": 652.12,
+            "text": " that I will write the body of this function later."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 652.12,
+            "end": 654.12,
+            "text": " that I will write the body of this function later."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 654.12,
+            "end": 656.12,
+            "text": " So I can write pass here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 656.52,
+            "end": 658.52,
+            "text": " Suppose I don't write pass here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 658.52,
+            "end": 660.52,
+            "text": " Suppose I leave it like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 660.52,
+            "end": 662.52,
+            "text": " I will get an error."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 662.52,
+            "end": 664.52,
+            "text": " Python is actually looking for the function body."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 664.52,
+            "end": 666.52,
+            "text": " It is not getting it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 666.52,
+            "end": 668.52,
+            "text": " So it is giving an indentation error."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 668.52,
+            "end": 670.52,
+            "text": " It is saying that what is this?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 670.52,
+            "end": 672.52,
+            "text": " So this is an indentation error."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 672.52,
+            "end": 674.52,
+            "text": " But"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 674.52,
+            "end": 676.52,
+            "text": " if I write pass here,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 676.52,
+            "end": 678.52,
+            "text": " then pass means"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 678.52,
+            "end": 680.52,
+            "text": " that I will write this function later."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 680.52,
+            "end": 682.52,
+            "text": " There is no need to do anything."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 682.52,
+            "end": 684.52,
+            "text": " Pass means there is no need to do anything."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 684.92,
+            "end": 686.92,
+            "text": " I have written the name of this function"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 686.92,
+            "end": 688.92,
+            "text": " and how many arguments it takes."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 688.92,
+            "end": 690.92,
+            "text": " It is written here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 690.92,
+            "end": 692.92,
+            "text": " And here pass means that I will come back"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 692.92,
+            "end": 694.92,
+            "text": " and complete this function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 694.92,
+            "end": 696.92,
+            "text": " Pass means go ahead and process the next program."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 696.92,
+            "end": 698.92,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 698.92,
+            "end": 700.92,
+            "text": " Now I will run."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 700.92,
+            "end": 702.92,
+            "text": " So this will not give an error."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 702.92,
+            "end": 704.92,
+            "text": " It will execute the program successfully."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 704.92,
+            "end": 706.92,
+            "text": " So this was pass."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 706.92,
+            "end": 708.92,
+            "text": " Now come here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 708.92,
+            "end": 710.92,
+            "text": " Function is a block of code that performs a specific task."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 710.92,
+            "end": 712.92,
+            "text": " I told you in bigger programs"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 713.3199999999999,
+            "end": 715.3199999999999,
+            "text": " that we have a lot of code."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 715.3199999999999,
+            "end": 717.3199999999999,
+            "text": " It is advisable that you break down your logic"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 717.3199999999999,
+            "end": 719.3199999999999,
+            "text": " in functions."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 719.3199999999999,
+            "end": 721.3199999999999,
+            "text": " So that your logic is separated."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 721.3199999999999,
+            "end": 723.3199999999999,
+            "text": " Whenever"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 723.3199999999999,
+            "end": 725.3199999999999,
+            "text": " you have to do programming in such a way"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 725.3199999999999,
+            "end": 727.3199999999999,
+            "text": " that suppose we are making a big program."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 727.3199999999999,
+            "end": 729.3199999999999,
+            "text": " Suppose we are making a website."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 729.3199999999999,
+            "end": 731.3199999999999,
+            "text": " We are making an e-commerce website."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 731.3199999999999,
+            "end": 733.3199999999999,
+            "text": " In which one function is to process orders."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 733.3199999999999,
+            "end": 735.3199999999999,
+            "text": " One function"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 735.3199999999999,
+            "end": 737.3199999999999,
+            "text": " is to check whether the user is logged in or not."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 737.3199999999999,
+            "end": 739.3199999999999,
+            "text": " One function is to check"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 739.3199999999999,
+            "end": 741.3199999999999,
+            "text": " whether the user's"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 741.72,
+            "end": 743.72,
+            "text": " pin code can be delivered or not."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 743.72,
+            "end": 745.72,
+            "text": " So this function can be written by 4-5 programmers."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 745.72,
+            "end": 747.72,
+            "text": " Let's say"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 747.72,
+            "end": 749.72,
+            "text": " I told my friend Shubham"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 749.72,
+            "end": 751.72,
+            "text": " that Shubham,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 751.72,
+            "end": 753.72,
+            "text": " you write the function of pin code serviceability."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 753.72,
+            "end": 755.72,
+            "text": " Meanwhile, I am doing the rest of the work."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 755.72,
+            "end": 757.72,
+            "text": " So it gets parallelized."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 757.72,
+            "end": 759.72,
+            "text": " I left it as an is greater function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 759.72,
+            "end": 761.72,
+            "text": " Or I left it as an is lesser function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 761.72,
+            "end": 763.72,
+            "text": " And I told my fellow programmer"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 763.72,
+            "end": 765.72,
+            "text": " that you do this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 765.72,
+            "end": 767.72,
+            "text": " I will just use this lesser."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 767.72,
+            "end": 769.72,
+            "text": " And it should print"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 770.12,
+            "end": 772.12,
+            "text": " whichever number is greater or lesser."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 772.12,
+            "end": 774.12,
+            "text": " Whatever is the function's function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 774.12,
+            "end": 776.12,
+            "text": " So the burden of writing"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 776.12,
+            "end": 778.12,
+            "text": " the body of this function is over."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 778.12,
+            "end": 780.12,
+            "text": " I will just use it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 780.12,
+            "end": 782.12,
+            "text": " This is also a big use of function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 782.12,
+            "end": 784.12,
+            "text": " Now functions are of two types."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 784.12,
+            "end": 786.12,
+            "text": " As I told you in the beginning,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 786.12,
+            "end": 788.12,
+            "text": " built-in functions and user-defined functions."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 788.12,
+            "end": 790.12,
+            "text": " Built-in functions are those"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 790.12,
+            "end": 792.12,
+            "text": " that we don't have to define with def keywords."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 792.12,
+            "end": 794.12,
+            "text": " User-defined functions are those"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 794.12,
+            "end": 796.12,
+            "text": " that we have to define with def."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 796.12,
+            "end": 798.12,
+            "text": " And we make it ourselves."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 798.52,
+            "end": 800.52,
+            "text": " We define it with the help of user-defined."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 800.52,
+            "end": 802.52,
+            "text": " We define it with the help of user-defined."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 802.52,
+            "end": 804.52,
+            "text": " Some examples of built-in functions are"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 804.52,
+            "end": 806.52,
+            "text": " min, max, len, sum, type, range, tick, list,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 806.52,
+            "end": 808.52,
+            "text": " double, set, print."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 808.52,
+            "end": 810.52,
+            "text": " There are many more."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 810.52,
+            "end": 812.52,
+            "text": " Like range."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 812.52,
+            "end": 814.52,
+            "text": " There are many more."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 814.52,
+            "end": 816.52,
+            "text": " You can google it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 816.52,
+            "end": 818.52,
+            "text": " List of all"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 818.52,
+            "end": 820.52,
+            "text": " List of all"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 820.52,
+            "end": 822.52,
+            "text": " built-in functions in python."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 822.52,
+            "end": 824.52,
+            "text": " There are callable,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 824.52,
+            "end": 826.52,
+            "text": " chr, class method, compile."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 826.92,
+            "end": 828.92,
+            "text": " There are many more."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 828.92,
+            "end": 830.92,
+            "text": " You can use them."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 830.92,
+            "end": 832.92,
+            "text": " But the point is"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 832.92,
+            "end": 834.92,
+            "text": " that we can write user-defined"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 834.92,
+            "end": 836.92,
+            "text": " function in this way."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 836.92,
+            "end": 838.92,
+            "text": " I have written pass here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 838.92,
+            "end": 840.92,
+            "text": " I have told you what pass is."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 840.92,
+            "end": 842.92,
+            "text": " Pass means I will write it later."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 842.92,
+            "end": 844.92,
+            "text": " This does not cause an error in the program."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 844.92,
+            "end": 846.92,
+            "text": " Now create a function using the def keyword"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 846.92,
+            "end": 848.92,
+            "text": " followed by a function name"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 848.92,
+            "end": 850.92,
+            "text": " followed by parenthesis and colon."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 850.92,
+            "end": 852.92,
+            "text": " This is the syntax."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 852.92,
+            "end": 854.92,
+            "text": " Write the name of the function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 855.3199999999999,
+            "end": 857.3199999999999,
+            "text": " Write the name of the function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 857.3199999999999,
+            "end": 859.3199999999999,
+            "text": " Write the argument."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 859.3199999999999,
+            "end": 861.3199999999999,
+            "text": " Close the parenthesis."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 861.3199999999999,
+            "end": 863.3199999999999,
+            "text": " Enter colon."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 863.3199999999999,
+            "end": 865.3199999999999,
+            "text": " If you are in a good IDE,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 865.3199999999999,
+            "end": 867.3199999999999,
+            "text": " it will be automatically indented."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 867.3199999999999,
+            "end": 869.3199999999999,
+            "text": " If you are coding in Microsoft Word,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 869.3199999999999,
+            "end": 871.3199999999999,
+            "text": " you have to press the tab."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 871.3199999999999,
+            "end": 873.3199999999999,
+            "text": " Do you understand?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 873.3199999999999,
+            "end": 875.3199999999999,
+            "text": " But this spacing is required here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 875.3199999999999,
+            "end": 877.3199999999999,
+            "text": " I don't know."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 877.3199999999999,
+            "end": 879.3199999999999,
+            "text": " The interpreter says"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 879.3199999999999,
+            "end": 881.3199999999999,
+            "text": " that I don't know."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 881.3199999999999,
+            "end": 883.3199999999999,
+            "text": " I will throw an error."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 883.72,
+            "end": 885.72,
+            "text": " We have seen this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 885.72,
+            "end": 887.72,
+            "text": " Rules to naming a function"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 887.72,
+            "end": 889.72,
+            "text": " are similar to that of naming variables."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 889.72,
+            "end": 891.72,
+            "text": " We have talked about"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 891.72,
+            "end": 893.72,
+            "text": " the rules of naming variables."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 893.72,
+            "end": 895.72,
+            "text": " Here also it is exactly the same."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 895.72,
+            "end": 897.72,
+            "text": " The same rules."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 897.72,
+            "end": 899.72,
+            "text": " Any statements and other code"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 899.72,
+            "end": 901.72,
+            "text": " with the function should be indented."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 901.72,
+            "end": 903.72,
+            "text": " Indented means this space should be there."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 903.72,
+            "end": 905.72,
+            "text": " If you use it, then if there is anything inside it,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 905.72,
+            "end": 907.72,
+            "text": " it will be more indented."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 907.72,
+            "end": 909.72,
+            "text": " Great!"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 909.72,
+            "end": 911.72,
+            "text": " Now how to call a function?"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 912.12,
+            "end": 914.12,
+            "text": " Let's do it like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 914.12,
+            "end": 916.12,
+            "text": " I have shown you by calling this generator."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 916.12,
+            "end": 918.12,
+            "text": " It will go here"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 918.12,
+            "end": 920.12,
+            "text": " and execute this logic"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 920.12,
+            "end": 922.12,
+            "text": " for these two values."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 922.12,
+            "end": 924.12,
+            "text": " Now there are 9 and 8 here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 924.12,
+            "end": 926.12,
+            "text": " So 9 and 8 will be executed here."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 926.12,
+            "end": 928.12,
+            "text": " It was a simple thing."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 928.12,
+            "end": 930.12,
+            "text": " So this is the basics of the function."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 930.12,
+            "end": 932.12,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 932.12,
+            "end": 934.12,
+            "text": " If you understood,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 934.12,
+            "end": 936.12,
+            "text": " then tell me by commenting."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 936.12,
+            "end": 938.12,
+            "text": " If you didn't understand,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 938.12,
+            "end": 940.12,
+            "text": " then tell me by commenting."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 940.52,
+            "end": 942.52,
+            "text": " I will try to make more videos like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 942.52,
+            "end": 944.52,
+            "text": " You can also write code with me."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 944.52,
+            "end": 946.52,
+            "text": " You can watch it once"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 946.52,
+            "end": 948.52,
+            "text": " and then write code with me."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 948.52,
+            "end": 950.52,
+            "text": " That's all for this video."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 950.52,
+            "end": 952.52,
+            "text": " If you haven't accessed the Python playlist yet,"
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 952.52,
+            "end": 954.52,
+            "text": " then access it."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 954.52,
+            "end": 956.52,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "20",
+            "title": "Functions_in_Python___Python_Tutorial_-_Day_#20(360p)",
+            "start": 956.52,
+            "end": 958.52,
+            "text": " I will see you next time."
+        }
+    ],
+    "text": " In today's video, we will talk about functions. What are functions? Sometimes we want to use our code, the logic of the code, multiple times. Let's say we want to print from 1 to 15 times in our program. And let's say the code to do this is of 10 lines. So we don't want to repeat these 10 lines in our program. There are two reasons for this. If we repeat these lines, so let's say I want to change the code in these lines, then I will have to repeat it where the 15 places where this program is being used. I have to repeat these lines where they are being used. I will have to make a mistake if I want to correct it in my program. Along with that, it will be very hectic for me. My number of lines will increase. If I separate this particular logic from my main program and make it a separate entity, then it will be easy for me to update it. And I will be able to use it 10 times without increasing my number of lines. So how will I do this? I will do it with the help of functions. That is, I will separate the logic and make it a function. I will say, there is a function to add. There is a function to get the average. There is a function to get the geometric mean. Sometimes the logic of functions is very complicated. For example, it can be a function to get the multiplication table of a given number. It can be a function to add 10 numbers. It can be a function to get the average. It can be a function to get the mean, median, and mode. So we will separate the logic and then just refer that we will get the mean of these numbers. And we will not see this entity much. We will make a function once and then use that function. Whatever I said, you may not have understood it so well. No problems, we are running on the computer screen right now. And I will understand this concept and then I will tell you. Let's get started. 🎵Music🎵 So function is basically a way of writing code. Assume that you are using a block of code in your program 10 or 50 times. So will you copy and paste it again and again? Assuming that the block of code is of 50 lines, 100 lines, 60, 70 lines. You will definitely not copy and paste it again and again. You will wrap it in a function so that you can reuse it again and again. So I will show you first how the function is made. And after that we will talk about things. Now here, what will I do? I will open a new file. Main.py And I will take this console here. Yes, it looks good. Things are arranged perfectly here. Now see, function is a block of code that performs a specific task whenever it is called. Now I will tell you in a very basic language. First, let's see what I have written. I will write def here. Okay? Or leave def too, I will start very simple. Assume I have a program that generates geometric mean. G mean is equal to I take two numbers. First of all, a is equal to 9 and b is equal to 8. Okay? What is geometric mean? a b divided by a plus b. Okay? So I will do 9. Or I will write a multiplied by b. And I will write divided by a plus b. Okay? I will put this in brackets. So that our geometric mean is correct. Okay? And then I will print geometric mean. Okay? I will run it. Calculation will be done and output will be obtained. We all know that. I know you know that. But I don't want to tell you this. Now assume that I take two more numbers. C and D. Assume C is equal to 8 and D is equal to 7. And assume I want to get their G mean again. So I have to write it again like this. C multiplied by D divided by C plus D. I can override the variable. But let's keep it simple. Okay? a b divided by a plus b. C D divided by C plus D. This is showing 9 and 8 geometric mean. And this is 8 and 7 geometric mean. So far so good. Everything is going according to plan. Now this is also a one line function. This code to get geometric mean is of one line. If it was of 10 lines, then? Assume it was a complex code. This would have been a 10 line code. So I would have to write 10 lines here and 10 lines here. And my code would have been of 20 lines. So what I will do is I will put this geometric mean in a function. I will say def and write G mean. Or calculate G mean and a and b. And what I will do in this? I will write mean is equal to and here I will write the logic like this. And I will write print mean. So what I have written after def keyword is the name of this function. a and b are arguments which this function is accepting. Okay? No arguments can be accepted by this function. It is not necessary that every function will accept arguments. But it is accepting. I can get a and b and it will give me this thing. Okay? So instead of doing this now I can simply say calculate G mean a, b. And instead of doing this I will comment this out for you guys. I can do something like this. And just so that you guys have the code I will do this which I wrote earlier. I will restore this. a here b here a here b. So now if I run this then the geometric mean of 9 and 8 will be printed. And then the geometric mean of 8 and 7 will be printed. And our results will be the same. You guys understood this story. So this way we can separate our logic. I can write another function in this program which will tell which number is greater than two. Now suppose instead of calculating geometric mean, what I have to do is to find out which number is greater than two. So I will simply write if a is greater than b print first is greater first number is greater. Okay? And then I will write else and print second number is greater. Okay? I will do this. Otherwise I will print second number is greater. And this is a very simple thing which you guys have to do many times. And here you can do number is greater and equal. Otherwise comments will come and people will say that this case is not handled. Okay, I have done it. So here I have also done calculate mean a. I will take this up. I have to find out which is greater than two. And then I have to print its geometric mean. I have to do the same with c and d. If c is greater than d, then this is greater. Now you see what will happen here. As soon as I run this code, you see here I got first number is greater then geometric mean. If the second number was greater, then I would have got second number is greater along with geometric mean. Okay? So far so good. Are you enjoying? Okay, good. Now see what will happen here. I want to do the same thing for many numbers. So I have to repeat this code again and again. Which is not ideal. So I will write a function. Def First of all, let's write a function. It tells python that we are going to write a function. Okay? Then I will write is greater a, b. Okay? A and b are arguments of variable sense function. Okay? I will paste the same code here. In fact, I will cut from here or paste and call this function here. Now the rules of indentation will have to be followed. If I am inside this function, then I have to put everything in the tab. That is, this is inside this function. Because I have given space here. Okay? Do you understand this? This is indentation. We have seen it before. Now if I want something to come inside this if condition, if it comes inside this if statement, then I have to give one more level of indent by pressing tab. I have given that too. And this is inside else. So I have put one more indent. And you see here, I can do the same thing here. Instead of writing such a big name, I can do is greater c, d. There is no need to write so big. I have written its short form. So basically you will say that it is short form. That is, you say that suppose two friends are very good friends. And at lunch time I have to tell my friend that I will eat at home. You go alone in the canteen. Now the two friends talk about this again and again. On a daily basis. And these two friends decided that we say such a big statement again and again. That I will eat at home. You go to the canteen and eat. Let's make a code word for this. And you know what that code word is? Binod. So he said that I will say binod. So you understand that I will eat at home. And you can go to the canteen and eat alone. So instead of saying such a big thing that I have to eat at home. You can go to the canteen and eat. The first friend will tell the second friend binod. He will understand that he will eat at home. I should go to the canteen and eat. So understand this function as it is. Instead of doing the entire thing, what are we doing? Let's make a code word for it. And define what this code word is. This is called function definition. This is a code word. Now wherever I write this greater, it means that for a and b, this thing has to be written. Now look here, I have done the same thing for c and d. So it will replace c and d and come here. So this is our function. I hope you understood what this thing is. Now come here. Now I will tell you one more thing. Suppose I am planning to make a big program. Suppose I am thinking that the way I made this greater, I can also make this lesser. I will write here def is lesser and that a, b will work like this. But I will write the body of this function later. Suppose I am thinking as a programmer that I will write the body of this function later. that I will write the body of this function later. So I can write pass here. Suppose I don't write pass here. Suppose I leave it like this. I will get an error. Python is actually looking for the function body. It is not getting it. So it is giving an indentation error. It is saying that what is this? So this is an indentation error. But if I write pass here, then pass means that I will write this function later. There is no need to do anything. Pass means there is no need to do anything. I have written the name of this function and how many arguments it takes. It is written here. And here pass means that I will come back and complete this function. Pass means go ahead and process the next program. I hope you understood. Now I will run. So this will not give an error. It will execute the program successfully. So this was pass. Now come here. Function is a block of code that performs a specific task. I told you in bigger programs that we have a lot of code. It is advisable that you break down your logic in functions. So that your logic is separated. Whenever you have to do programming in such a way that suppose we are making a big program. Suppose we are making a website. We are making an e-commerce website. In which one function is to process orders. One function is to check whether the user is logged in or not. One function is to check whether the user's pin code can be delivered or not. So this function can be written by 4-5 programmers. Let's say I told my friend Shubham that Shubham, you write the function of pin code serviceability. Meanwhile, I am doing the rest of the work. So it gets parallelized. I left it as an is greater function. Or I left it as an is lesser function. And I told my fellow programmer that you do this. I will just use this lesser. And it should print whichever number is greater or lesser. Whatever is the function's function. So the burden of writing the body of this function is over. I will just use it. This is also a big use of function. Now functions are of two types. As I told you in the beginning, built-in functions and user-defined functions. Built-in functions are those that we don't have to define with def keywords. User-defined functions are those that we have to define with def. And we make it ourselves. We define it with the help of user-defined. We define it with the help of user-defined. Some examples of built-in functions are min, max, len, sum, type, range, tick, list, double, set, print. There are many more. Like range. There are many more. You can google it. List of all List of all built-in functions in python. There are callable, chr, class method, compile. There are many more. You can use them. But the point is that we can write user-defined function in this way. I have written pass here. I have told you what pass is. Pass means I will write it later. This does not cause an error in the program. Now create a function using the def keyword followed by a function name followed by parenthesis and colon. This is the syntax. Write the name of the function. Write the name of the function. Write the argument. Close the parenthesis. Enter colon. If you are in a good IDE, it will be automatically indented. If you are coding in Microsoft Word, you have to press the tab. Do you understand? But this spacing is required here. I don't know. The interpreter says that I don't know. I will throw an error. We have seen this. Rules to naming a function are similar to that of naming variables. We have talked about the rules of naming variables. Here also it is exactly the same. The same rules. Any statements and other code with the function should be indented. Indented means this space should be there. If you use it, then if there is anything inside it, it will be more indented. Great! Now how to call a function? Let's do it like this. I have shown you by calling this generator. It will go here and execute this logic for these two values. Now there are 9 and 8 here. So 9 and 8 will be executed here. It was a simple thing. So this is the basics of the function. I hope you understood. If you understood, then tell me by commenting. If you didn't understand, then tell me by commenting. I will try to make more videos like this. You can also write code with me. You can watch it once and then write code with me. That's all for this video. If you haven't accessed the Python playlist yet, then access it. Thank you so much for watching this video. I will see you next time."
+}

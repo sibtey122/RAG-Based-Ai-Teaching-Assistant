@@ -1,0 +1,782 @@
+{
+    "chunks": [
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 0.0,
+            "end": 2.0,
+            "text": " We saw for loops in the last video"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 2.0,
+            "end": 4.0,
+            "text": " We had a lot of fun using for loops"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 4.0,
+            "end": 6.0,
+            "text": " And we saw how"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 6.0,
+            "end": 8.0,
+            "text": " a for loop makes things very easy"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 8.0,
+            "end": 10.0,
+            "text": " And along with for loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 10.0,
+            "end": 12.0,
+            "text": " we saw how"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 12.0,
+            "end": 14.0,
+            "text": " we can print multiplication tables"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 14.0,
+            "end": 16.0,
+            "text": " Now we will see how the same thing can be done in while loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 16.0,
+            "end": 18.0,
+            "text": " And why are while loops made"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 18.0,
+            "end": 20.0,
+            "text": " in the language? Why did they put it in"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 20.0,
+            "end": 22.0,
+            "text": " Python programming? We introduced while loops"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 22.0,
+            "end": 24.0,
+            "text": " in Python programming so that"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 24.0,
+            "end": 26.0,
+            "text": " the programmer's time is saved. How? Let's go to the computer screen"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 26.0,
+            "end": 28.0,
+            "text": " and I will tell you"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 28.0,
+            "end": 30.0,
+            "text": " So now we are going to talk about"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 30.0,
+            "end": 32.0,
+            "text": " while loop in Python"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 32.0,
+            "end": 34.0,
+            "text": " How can we use while loop?"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 34.0,
+            "end": 36.0,
+            "text": " First of all, I will tell you that"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 36.0,
+            "end": 38.0,
+            "text": " whether you use while loop or for loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 38.0,
+            "end": 40.0,
+            "text": " you have to be able to do both"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 40.0,
+            "end": 42.0,
+            "text": " But sometimes while loop syntax"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 42.0,
+            "end": 44.0,
+            "text": " is convenient for us in some cases"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 44.0,
+            "end": 46.0,
+            "text": " and sometimes for loop syntax is convenient"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 46.0,
+            "end": 48.0,
+            "text": " In the syntax of for loop, we saw"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 48.0,
+            "end": 50.0,
+            "text": " that we write for"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 50.0,
+            "end": 52.0,
+            "text": " i in range of"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 52.0,
+            "end": 54.0,
+            "text": " i in range of"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 54.0,
+            "end": 56.0,
+            "text": " i in range of"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 56.0,
+            "end": 58.0,
+            "text": " we write for i in range"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 58.0,
+            "end": 60.0,
+            "text": " and if I write three here"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 60.0,
+            "end": 62.0,
+            "text": " and I will print i here"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 62.0,
+            "end": 64.0,
+            "text": " then simple thing is"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 64.0,
+            "end": 66.0,
+            "text": " I will get zero, one and two"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 66.0,
+            "end": 68.0,
+            "text": " You all know this"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 68.0,
+            "end": 70.0,
+            "text": " If I do the same thing with the help of while loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 70.0,
+            "end": 72.0,
+            "text": " then what I will do is first of all make a variable"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 72.0,
+            "end": 74.0,
+            "text": " then I will write while i is"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 74.0,
+            "end": 76.0,
+            "text": " less than three"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 76.0,
+            "end": 78.0,
+            "text": " and after this I will print"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 78.0,
+            "end": 80.0,
+            "text": " i and after that"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 80.0,
+            "end": 82.0,
+            "text": " I will increment the value of i"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 82.0,
+            "end": 84.0,
+            "text": " Let me explain what I have done"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 84.0,
+            "end": 91.36,
+            "text": " ok, see what I did here, I gave a condition in while, I said that make i's value 0"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 91.36,
+            "end": 98.6,
+            "text": " ok, after that what I did, I said while, means till i's value is less than 3"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 98.6,
+            "end": 104.6,
+            "text": " till then keep printing i's value and in every iteration I am increasing i's value"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 104.6,
+            "end": 111.4,
+            "text": " so once 0 will be printed, then i's value will be 1, then 1 will be printed, then i's value will be 2"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 111.4,
+            "end": 119.2,
+            "text": " then 2 will be printed, then i's value will be 3, but as i's value will increase and this loop will keep on executing"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 119.2,
+            "end": 123.4,
+            "text": " this condition will be checked in every iteration, now I will explain you how this works"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 123.4,
+            "end": 130.8,
+            "text": " i's value is 0, first of all it will come here in line no. 5, it will say that is this condition satisfying or not"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 130.8,
+            "end": 135.6,
+            "text": " because if it is not satisfying then we don't want to execute anything inside it"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 135.79999999999998,
+            "end": 142.0,
+            "text": " ok, it will execute because this condition is true, 0 is less than 3 is true"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 142.0,
+            "end": 149.2,
+            "text": " so the answer is yes, condition is true, print i means print 0, 0 will be printed here"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 149.2,
+            "end": 157.4,
+            "text": " then after this i's value will be 1, it will go here again, does 1 less than 3, yes it is"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 157.4,
+            "end": 163.79999999999998,
+            "text": " so it will print 1, i's value will be 2, does 2 less than 3, yes it is"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 164.0,
+            "end": 170.60000000000002,
+            "text": " it will print 2, i's value will be 3, does 3 less than 3, no it is not"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 170.60000000000002,
+            "end": 179.20000000000002,
+            "text": " because 3 less than 3 is not true, so you see here i's value will not be printed, the masala inside it will not be executed"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 179.20000000000002,
+            "end": 185.20000000000002,
+            "text": " and it will come out of the loop, and I will write here done with the loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 185.20000000000002,
+            "end": 193.0,
+            "text": " now I will remove this for loop, if I run this then 0, 1 and 2 will work here"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 193.0,
+            "end": 197.8,
+            "text": " but if I make it i is less than or equal to 3, you also keep this in mind"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 197.8,
+            "end": 204.4,
+            "text": " 3 is less than or equal to 3 is true, if we talk about 3 is less than or equal to 3 then it is true"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 204.4,
+            "end": 212.6,
+            "text": " because less than or equal to means either less or equal, so if we talk about 3, i is equal to 3 then this condition is satisfied"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 212.6,
+            "end": 218.6,
+            "text": " 3 is less than or equal to 3, so while 3 is less than or equal to 3, print will be 3 here"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 218.79999999999998,
+            "end": 224.4,
+            "text": " so what will happen here, instead of 0, 1, 2, 0, 1, 2, 3 will be printed, if I put less than or equal to here"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 224.4,
+            "end": 228.6,
+            "text": " so you see here 0, 1, 2, 3 is printed, so this is how while loop works"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 228.6,
+            "end": 234.6,
+            "text": " ideally we don't use while loop with numbers, but we use it with complex conditions"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 234.6,
+            "end": 244.2,
+            "text": " like I will tell you, let's say user gave an input, so I will write here int input"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 244.2,
+            "end": 253.79999999999998,
+            "text": " I told you that we can take input of user as an integer, this is important, as an integer"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 253.79999999999998,
+            "end": 261.2,
+            "text": " I will say while i is less than or equal to 3, you keep taking input from user, so I will put this in loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 261.2,
+            "end": 269.0,
+            "text": " I will say keep taking input from user till, I will make this number bigger, keep putting smaller number than 38"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 269.0,
+            "end": 272.2,
+            "text": " and keep printing it, and I will remove i is equal to i plus 1 from here"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 272.2,
+            "end": 284.2,
+            "text": " so what is this loop doing, it is saying keep taking input from user till i is less than or equal to 38"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 284.2,
+            "end": 291.2,
+            "text": " so I will run this program, as soon as I run it, here it is saying i is not defined, so I will do one thing"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 291.2,
+            "end": 297.2,
+            "text": " I will have to take initial value of i from user, so before running while loop, I will take value of i"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 297.2,
+            "end": 306.2,
+            "text": " I took value of i from user, so I will ask value of i, let's say I told 8, as 8 is less than or equal to 38"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 306.2,
+            "end": 315.2,
+            "text": " it will ask again and will print it, or let's say I will print 9, 9 enter, so it printed 9 and asked me again"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 315.2,
+            "end": 322.2,
+            "text": " let's say I write 34, it asked me again, let's say I write 38, 38 is actually less than or equal to 38"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 322.2,
+            "end": 330.2,
+            "text": " so it will keep running in loop, these lines will keep executing, till when? till i is less than or equal to 38"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 330.2,
+            "end": 337.2,
+            "text": " and the moment the value of i becomes greater than 38, means if this condition is not satisfied"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 337.2,
+            "end": 343.2,
+            "text": " then it will come out of the loop, it will print done with the loop and finish the work"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 343.2,
+            "end": 352.2,
+            "text": " so here if I print 98, condition is checked, condition is false, it is printed and the program is over"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 352.2,
+            "end": 359.2,
+            "text": " I hope you understood this, now here I have written as the name suggests while loop executes statements while the condition is true"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 359.2,
+            "end": 365.2,
+            "text": " till the condition is true, while loop will keep executing, as soon as the condition becomes false, the interpreter comes out of the loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 365.2,
+            "end": 368.2,
+            "text": " interpreter means python which is executing, what is the meaning of interpreter?"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 368.2,
+            "end": 374.2,
+            "text": " interpreter means the one who is executing our program, who is controlling our program, whenever I say interpreter, it means"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 374.2,
+            "end": 381.2,
+            "text": " what will interpreter do? it will come out, means the control will come out, and if this condition is true, then it will keep running in this loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 381.2,
+            "end": 388.2,
+            "text": " I say interpreter, I say control, I say program control, it is the same thing, you are understanding what I am saying"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 388.2,
+            "end": 394.2,
+            "text": " now this is the program, you can run this, here I have given a very simple example of a decrementing loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 394.2,
+            "end": 401.2,
+            "text": " now this is also important, I will comment this, this is also very important, this is a decrementing loop, a decrementing while loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 401.2,
+            "end": 406.2,
+            "text": " what is happening, the value of count is 5 and condition is saying that count should be greater than 0"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 406.2,
+            "end": 412.2,
+            "text": " so if I decrease the value of count in the loop, then at one time the condition will be false, because at one time the value of count will be 0"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 412.2,
+            "end": 419.2,
+            "text": " so this is the reverse loop, reverse while loop, decrementing while loop, first 5 will be printed, then 4, 3, 2, 1"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 419.2,
+            "end": 425.2,
+            "text": " if I explain the execution of this, then listen, the value of count was 5, this condition was true because 5 is greater than 0"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 425.2,
+            "end": 433.2,
+            "text": " print count, print became 5, then count is equal to count minus, the value of count became 4, the condition will be checked again because it is in the while loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 433.2,
+            "end": 443.2,
+            "text": " is 4 greater than 0? yes, 4 will be printed, again the value will be 3 because of this line, then 3 will be checked, 3 will be printed, then 2 will be printed, then 1 will be printed, so on"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 443.2,
+            "end": 453.2,
+            "text": " at one time the value of count will be 0, is 0 greater than 0? no, absolutely not, so this condition will be false and the program will exit out of the loop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 453.2,
+            "end": 461.2,
+            "text": " I hope everyone understood this, here the count variable is set to 5, I have explained this thing here, which decrements after each iteration"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 461.2,
+            "end": 467.2,
+            "text": " iteration means, the number of times it enters the loop, it becomes an iteration, it went into the loop once, went into the loop of condition check, one iteration"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 467.2,
+            "end": 477.2,
+            "text": " if you check the condition again, it will go into the loop, second iteration, this is what iteration means, depending upon the while loop condition, we need to either increment or decrement the counter variable"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 477.2,
+            "end": 485.2,
+            "text": " now we have to increase or decrease according to our program, if we make a mistake in the while loop, suppose I made a mistake and made count equal to count plus 1"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 485.2,
+            "end": 505.2,
+            "text": " this will become an infinite loop, and it will keep printing the value, it will keep on doing this, until I cancel it, it will not stop"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 505.2,
+            "end": 519.2,
+            "text": " I have to cancel it, and I will delete it, and I have to cancel it, I have run the infinite while loop, how do I cancel it? I think I can close this console and do this"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 519.2,
+            "end": 543.2,
+            "text": " I can stop the program, I have run it again, I will fix it, sorry replate people, I am taking so much of your compute, infinite loop will go, let me tell you an incident"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 543.2,
+            "end": 567.2,
+            "text": " I had a lot of ants on my laptop, I had run an infinite while loop, I was in java programming language, and my laptop's fan was spinning so fast, it felt like it was going to fly away like a drone, and the ants ran away, so the while loop can be useful in other things as well"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 627.2,
+            "end": 646.2,
+            "text": " if I make count equal to minus 5, will else execute? let me know in the comment, I hope you guessed it, now you can see I am inside else will print, so this is a very simple thing, now I want to tell you one more thing"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 646.2,
+            "end": 664.2,
+            "text": " we have do while loop in other programming languages, it is not there in python, it executes the loop once, do while loop is made for such cases, which we discussed earlier, I will comment below"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 664.2,
+            "end": 688.2,
+            "text": " we have run it once outside the while loop, now I will print ib, it will be a good do while loop, do while loop runs the loop once, irrespective of whether the condition is true or not"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 688.2,
+            "end": 717.2,
+            "text": " if do while loop was there, it would have been the same, I will tell you the syntax of do while loop, it does not work in python, it works in C, java, c++, but you should know how do while loop works, now I am not teaching you C language, here there is a condition and content, so the loop body, in fact I should write loop body here, so what happens is that this thing is executed first"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 718.2,
+            "end": 747.2,
+            "text": " if the condition is true, then it is executed, so sometimes there is a question in python, emulate do while loop in python, so this is a very popular question, so I am telling you what is do while loop, now if you say that I am learning python, I do not know what is do while loop, so do while loop is a simple while loop, which is executed once irrespective of whether the condition is true or not"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 748.2,
+            "end": 777.2,
+            "text": " it will be executed once, then the condition will be checked, then it will be executed, condition will be true, then it will be executed again, if it is false, then it will come out, so this is do while loop, now I will tell you one more thing, in the next video I will tell you about break and continue statement, in the meantime, what you have to do is try to figure it out yourself, now you will say why should I figure it out myself, when you figure things out yourself, and when you understand it, you will have a different feeling, remember this, in the next video I will tell you about break and continue statement"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 778.2,
+            "end": 807.2,
+            "text": " and it's your duty to come back to this rappel, day 18 rappel and try do while loop emulation yourself, what is the meaning of emulation, what you have to do is simply emulate do while loop, now this is a way to emulate do while loop, I wrote body twice, if the body was of 2000 lines, then our code would have been of 4000 lines, because once you write outside, once you write inside, that is not ideal, so there is a better way which you will adopt"
+        },
+        {
+            "number": "18",
+            "title": "While_Loops_in_Python___Python_Tutorial_-_Day_#18(360p)",
+            "start": 808.2,
+            "end": 830.2,
+            "text": " so watch the next video, watch the video of day 19, after that you try to emulate do while loop, I hope everyone understood what is while loop, if you have not accessed the playlist of python yet, then do access it, that's it for now, thank you so much for watching this video and I will see you next time"
+        }
+    ],
+    "text": " We saw for loops in the last video We had a lot of fun using for loops And we saw how a for loop makes things very easy And along with for loop we saw how we can print multiplication tables Now we will see how the same thing can be done in while loop And why are while loops made in the language? Why did they put it in Python programming? We introduced while loops in Python programming so that the programmer's time is saved. How? Let's go to the computer screen and I will tell you So now we are going to talk about while loop in Python How can we use while loop? First of all, I will tell you that whether you use while loop or for loop you have to be able to do both But sometimes while loop syntax is convenient for us in some cases and sometimes for loop syntax is convenient In the syntax of for loop, we saw that we write for i in range of i in range of i in range of we write for i in range and if I write three here and I will print i here then simple thing is I will get zero, one and two You all know this If I do the same thing with the help of while loop then what I will do is first of all make a variable then I will write while i is less than three and after this I will print i and after that I will increment the value of i Let me explain what I have done ok, see what I did here, I gave a condition in while, I said that make i's value 0 ok, after that what I did, I said while, means till i's value is less than 3 till then keep printing i's value and in every iteration I am increasing i's value so once 0 will be printed, then i's value will be 1, then 1 will be printed, then i's value will be 2 then 2 will be printed, then i's value will be 3, but as i's value will increase and this loop will keep on executing this condition will be checked in every iteration, now I will explain you how this works i's value is 0, first of all it will come here in line no. 5, it will say that is this condition satisfying or not because if it is not satisfying then we don't want to execute anything inside it ok, it will execute because this condition is true, 0 is less than 3 is true so the answer is yes, condition is true, print i means print 0, 0 will be printed here then after this i's value will be 1, it will go here again, does 1 less than 3, yes it is so it will print 1, i's value will be 2, does 2 less than 3, yes it is it will print 2, i's value will be 3, does 3 less than 3, no it is not because 3 less than 3 is not true, so you see here i's value will not be printed, the masala inside it will not be executed and it will come out of the loop, and I will write here done with the loop now I will remove this for loop, if I run this then 0, 1 and 2 will work here but if I make it i is less than or equal to 3, you also keep this in mind 3 is less than or equal to 3 is true, if we talk about 3 is less than or equal to 3 then it is true because less than or equal to means either less or equal, so if we talk about 3, i is equal to 3 then this condition is satisfied 3 is less than or equal to 3, so while 3 is less than or equal to 3, print will be 3 here so what will happen here, instead of 0, 1, 2, 0, 1, 2, 3 will be printed, if I put less than or equal to here so you see here 0, 1, 2, 3 is printed, so this is how while loop works ideally we don't use while loop with numbers, but we use it with complex conditions like I will tell you, let's say user gave an input, so I will write here int input I told you that we can take input of user as an integer, this is important, as an integer I will say while i is less than or equal to 3, you keep taking input from user, so I will put this in loop I will say keep taking input from user till, I will make this number bigger, keep putting smaller number than 38 and keep printing it, and I will remove i is equal to i plus 1 from here so what is this loop doing, it is saying keep taking input from user till i is less than or equal to 38 so I will run this program, as soon as I run it, here it is saying i is not defined, so I will do one thing I will have to take initial value of i from user, so before running while loop, I will take value of i I took value of i from user, so I will ask value of i, let's say I told 8, as 8 is less than or equal to 38 it will ask again and will print it, or let's say I will print 9, 9 enter, so it printed 9 and asked me again let's say I write 34, it asked me again, let's say I write 38, 38 is actually less than or equal to 38 so it will keep running in loop, these lines will keep executing, till when? till i is less than or equal to 38 and the moment the value of i becomes greater than 38, means if this condition is not satisfied then it will come out of the loop, it will print done with the loop and finish the work so here if I print 98, condition is checked, condition is false, it is printed and the program is over I hope you understood this, now here I have written as the name suggests while loop executes statements while the condition is true till the condition is true, while loop will keep executing, as soon as the condition becomes false, the interpreter comes out of the loop interpreter means python which is executing, what is the meaning of interpreter? interpreter means the one who is executing our program, who is controlling our program, whenever I say interpreter, it means what will interpreter do? it will come out, means the control will come out, and if this condition is true, then it will keep running in this loop I say interpreter, I say control, I say program control, it is the same thing, you are understanding what I am saying now this is the program, you can run this, here I have given a very simple example of a decrementing loop now this is also important, I will comment this, this is also very important, this is a decrementing loop, a decrementing while loop what is happening, the value of count is 5 and condition is saying that count should be greater than 0 so if I decrease the value of count in the loop, then at one time the condition will be false, because at one time the value of count will be 0 so this is the reverse loop, reverse while loop, decrementing while loop, first 5 will be printed, then 4, 3, 2, 1 if I explain the execution of this, then listen, the value of count was 5, this condition was true because 5 is greater than 0 print count, print became 5, then count is equal to count minus, the value of count became 4, the condition will be checked again because it is in the while loop is 4 greater than 0? yes, 4 will be printed, again the value will be 3 because of this line, then 3 will be checked, 3 will be printed, then 2 will be printed, then 1 will be printed, so on at one time the value of count will be 0, is 0 greater than 0? no, absolutely not, so this condition will be false and the program will exit out of the loop I hope everyone understood this, here the count variable is set to 5, I have explained this thing here, which decrements after each iteration iteration means, the number of times it enters the loop, it becomes an iteration, it went into the loop once, went into the loop of condition check, one iteration if you check the condition again, it will go into the loop, second iteration, this is what iteration means, depending upon the while loop condition, we need to either increment or decrement the counter variable now we have to increase or decrease according to our program, if we make a mistake in the while loop, suppose I made a mistake and made count equal to count plus 1 this will become an infinite loop, and it will keep printing the value, it will keep on doing this, until I cancel it, it will not stop I have to cancel it, and I will delete it, and I have to cancel it, I have run the infinite while loop, how do I cancel it? I think I can close this console and do this I can stop the program, I have run it again, I will fix it, sorry replate people, I am taking so much of your compute, infinite loop will go, let me tell you an incident I had a lot of ants on my laptop, I had run an infinite while loop, I was in java programming language, and my laptop's fan was spinning so fast, it felt like it was going to fly away like a drone, and the ants ran away, so the while loop can be useful in other things as well if I make count equal to minus 5, will else execute? let me know in the comment, I hope you guessed it, now you can see I am inside else will print, so this is a very simple thing, now I want to tell you one more thing we have do while loop in other programming languages, it is not there in python, it executes the loop once, do while loop is made for such cases, which we discussed earlier, I will comment below we have run it once outside the while loop, now I will print ib, it will be a good do while loop, do while loop runs the loop once, irrespective of whether the condition is true or not if do while loop was there, it would have been the same, I will tell you the syntax of do while loop, it does not work in python, it works in C, java, c++, but you should know how do while loop works, now I am not teaching you C language, here there is a condition and content, so the loop body, in fact I should write loop body here, so what happens is that this thing is executed first if the condition is true, then it is executed, so sometimes there is a question in python, emulate do while loop in python, so this is a very popular question, so I am telling you what is do while loop, now if you say that I am learning python, I do not know what is do while loop, so do while loop is a simple while loop, which is executed once irrespective of whether the condition is true or not it will be executed once, then the condition will be checked, then it will be executed, condition will be true, then it will be executed again, if it is false, then it will come out, so this is do while loop, now I will tell you one more thing, in the next video I will tell you about break and continue statement, in the meantime, what you have to do is try to figure it out yourself, now you will say why should I figure it out myself, when you figure things out yourself, and when you understand it, you will have a different feeling, remember this, in the next video I will tell you about break and continue statement and it's your duty to come back to this rappel, day 18 rappel and try do while loop emulation yourself, what is the meaning of emulation, what you have to do is simply emulate do while loop, now this is a way to emulate do while loop, I wrote body twice, if the body was of 2000 lines, then our code would have been of 4000 lines, because once you write outside, once you write inside, that is not ideal, so there is a better way which you will adopt so watch the next video, watch the video of day 19, after that you try to emulate do while loop, I hope everyone understood what is while loop, if you have not accessed the playlist of python yet, then do access it, that's it for now, thank you so much for watching this video and I will see you next time"
+}

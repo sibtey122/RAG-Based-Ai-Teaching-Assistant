@@ -1,0 +1,17 @@
+﻿venv/
+__pycache__/
+*.pyc
+
+node_modules/
+dist/
+dist-ssr/
+
+.env
+*.joblib
+
+audios/
+videos/
+
+prompt.txt
+response.txt
+output.json
